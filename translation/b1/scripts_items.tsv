@@ -1,0 +1,91 @@
+id	sha1	en
+Entrance/R1ent01.itm:10:0	6bdfb536a91c	Italian Light
+Entrance/R1ent02.itm:10:0	c6cb6255be95	Sharp Glass
+Entrance/R3ent03.itm:10:0	296df1b494ca	Chic Stone
+Entrance/R3ent04.itm:10:0	11f3cf76bb39	Italian Cafe
+Entrance/R3ent05.itm:10:0	231cba4576b8	Glass & Wood
+Entrance/R3ent06.itm:10:0	cb78f4574e32	Silver-01
+Entrance/R3ent08.itm:10:0	205245dd25dd	Cool German
+Entrance/R3ent09.itm:10:0	67fb25dd4795	Little Silence
+Entrance/R3ent10.itm:10:0	11b67136c1a5	Gray Brick
+Entrance/R3ent11.itm:10:0	bb8a540d7868	Orange Plate
+Entrance/R3ent15.itm:10:0	37e19a17f1cf	Green World
+Entrance/R3ent16.itm:10:0	b81329b42799	Urban Wood
+Entrance/R3ent17.itm:10:0	752408a9cf43	Green Level
+Entrance/R3ent18.itm:10:0	74c20a0e5415	Rose Red
+Entrance/R3ent19.itm:10:0	cbda9fb72503	Salzburg
+Entrance/R3ent20.itm:10:0	a7efa02f76b3	French Blue
+Equitem/R3kit3.itm:12:0	5b8a42bfe6ab	System Wood No.8
+Equitem/R3kit4.itm:12:0	20812b5f416e	System Brick No.1
+Floor/R1flo10.itm:6:0	f58d38858615	Fine Cream
+Floor/R1flo13.itm:6:0	89b1a2633088	Blue Wind
+Floor/R3flo02.itm:6:0	82c5ece4b51f	Tile Stone
+Floor/R3flo03.itm:6:0	223298551556	Wood Tiling
+Floor/R3flo05.itm:6:0	ec5b14335f39	Urban Tile
+Floor/R3flo07.itm:6:0	bdbcd11b433b	Scotch Carpet
+Floor/R3flo08.itm:6:0	e72f6ac7f175	Cream Point
+Floor/R3flo09.itm:6:0	cff0c0585273	Tile Tile
+Floor/R3flo11.itm:6:0	4b057b2d65cd	Tartan No.02
+Floor/R3flo14.itm:6:0	45517b107af4	Little Stripe
+Floor/R3flo16.itm:6:0	a0f12add502c	Light French
+Floor/R3flo17.itm:6:0	706403aa5a85	Green Green
+Floor/R3flo18.itm:6:0	4623223183e0	Light Tree
+Floor/R3flo19.itm:6:0	e1a2b65df8ed	Brightness
+Floor/R3flo20.itm:6:0	69132ae97f84	Fog White
+Tabitem/R0tab01.itm:12:0	51ef09548487	Plain White No.2
+Tabitem/R0tab02.itm:12:0	1dcad9e8b0d5	Plain White No.4
+Tabitem/R0tab03.itm:12:0	61626f4629aa	Plain White No.6
+Tabitem/R0tab04.itm:12:0	5c8ede508949	Stripe No.2
+Tabitem/R0tab05.itm:12:0	027af41c3668	Stripe No.4
+Tabitem/R0tab25.itm:12:0	e0ed0cb6489e	Gray Pane No.1
+Tabitem/R1itm03.itm:12:0	92051bb52434	Benjamin
+Tabitem/R3itm09.itm:12:0	811eccc2688e	Block Tree
+Tabitem/R3itm10.itm:12:0	5779315bb659	Block Flower
+Tabitem/R3tab12.itm:12:0	42f62c140630	Fine Sky No.2
+Tabitem/R3tab13.itm:12:0	fa07a0aaf7dd	Fine Sky No.4
+Tabitem/R3tab14.itm:12:0	8f1c5013373f	Fine Sky No.6
+Tabitem/R3tab15.itm:12:0	795a2573cfce	Afternoon No.2
+Tabitem/R3tab16.itm:12:0	e683aba5aedd	Afternoon No.4
+Tabitem/R3tab17.itm:12:0	44ac4e09deb4	Afternoon No.6
+Tabitem/R3tab18.itm:12:0	0f3a6aca891a	True Blue No.2
+Tabitem/R3tab19.itm:12:0	e84aca769ba0	True Blue No.4
+Tabitem/R3tab20.itm:12:0	2f182a5144a4	True Blue No.6
+Tabitem/R3tab21.itm:12:0	b27064654f12	French Red No.2
+Tabitem/R3tab22.itm:12:0	c6320a491667	French Red No.4
+Tabitem/R3tab23.itm:12:0	7ceaab9a3d28	French Red No.6
+Tabitem/R3tab26.itm:12:0	8eb55def75f3	Italian Red
+Tabitem/R3tab27.itm:12:0	e8d82e9baf24	Blue Blue
+Tabitem/R3tab29.itm:12:0	e8db1c264822	Plane No.1
+Wall1/R0wa117.itm:9:0	554df09fac22	Rocks
+Wall1/R1wa102.itm:9:0	5bdbffda5761	Light Wood
+Wall1/R1wa104.itm:9:0	5d723b2cfe81	Brick Road
+Wall1/R3wa103.itm:9:0	082c0bcd386a	Glass Wood
+Wall1/R3wa105.itm:9:0	593905b31972	Austria
+Wall1/R3wa106.itm:9:0	251b6dc80baf	Urban Glass
+Wall1/R3wa107.itm:9:0	41723d215368	Provence
+Wall1/R3wa108.itm:9:0	1739d618c1c0	Mansion Brick
+Wall1/R3wa109.itm:9:0	e9d8ee928c78	Castle
+Wall1/R3wa111.itm:9:0	dd8cec25e950	Glassy Metal
+Wall1/R3wa113.itm:9:0	716c9f27e596	Light Orange
+Wall1/R3wa114.itm:9:0	bd9cda10d825	Hollanel
+Wall1/R3wa115.itm:9:0	927069ed4408	Paris No.1
+Wall1/R3wa116.itm:9:0	e1a2b65df8ed	Brightness
+Wall1/R3wa119.itm:9:0	ff1d56ced80f	Napoli Cafe
+Wall1/R3wa120.itm:9:0	4486ea1ec435	Blue Sky
+Wall2/R1wa201.itm:10:0	ded3a8c9d129	Simple Wood
+Wall2/R1wa203.itm:10:0	fce9bc6b4680	Milky Wall
+Wall2/R1wa205.itm:10:0	6088ab9499ac	Cafe No.3
+Wall2/R3wa202.itm:10:0	1cd9aca1618e	Cafe No.1
+Wall2/R3wa204.itm:10:0	ea929ef2e494	Stone Edge
+Wall2/R3wa206.itm:10:0	f33ad30b4bfe	Gray Arch
+Wall2/R3wa207.itm:10:0	38661e9ae43c	Urban Choke
+Wall2/R3wa209.itm:10:0	3790f183be87	Brown Orange
+Wall2/R3wa210.itm:10:0	407ea63b8a18	Beach Stone
+Wall2/R3wa211.itm:10:0	22ad979c2254	Cool Gray
+Wall2/R3wa213.itm:10:0	d17c5e35dcec	Green Forest
+Wall2/R3wa214.itm:10:0	ad8b81096860	Brick No.1
+Wall2/R3wa215.itm:10:0	805e1a9b50fd	Light Metal
+Wall2/R3wa216.itm:10:0	9e3440071c38	Simple White
+Wall2/R3wa218.itm:10:0	e6478a698761	Orient Brown
+Wall2/R3wa219.itm:10:0	246bfb3d4d0e	Summer White
+Wall2/R3wa220.itm:10:0	f7d41ba6b4d5	Gray Museum

@@ -1,0 +1,788 @@
+id	sha1	en
+menu:128:0	9342274b95bf	&File
+menu:128:0.0	d84421afc787	&New Restaurant\tCtrl+N
+menu:128:0.1	4466616639af	&Open...\tCtrl+O
+menu:128:0.3	5f295e12f404	&Save\tCtrl+S
+menu:128:0.4	d73bff1221c1	Save &As...
+menu:128:0.6	072f6a534cb4	Recent File
+menu:128:0.8	f49b46a49424	E&xit
+menu:128:1	f35c34497d57	&Settings
+menu:128:1.0	13d4afa810db	Restaurant &Data
+menu:128:1.1	3d2a2e1902de	&General Settings
+menu:128:1.3	acace04a314a	&Relocate
+menu:128:1.5	9d90272a98e8	&Cleaning
+menu:128:1.6	ac56bdd8fc73	Dishes/&Menu
+menu:128:1.7	fa377cfcabfd	S&taff
+menu:128:1.9	478b5b9112cd	&Floor Layout
+menu:128:2	a80892be9e4b	&Options
+menu:128:2.0	93087e87481b	&Sound Effects
+menu:128:2.1	018e99a7953e	&BGM
+menu:128:3	e9e56c5a2bec	&Help
+menu:128:3.0	2204d86cc3f9	&About The Bistro...
+dlg:100:title	d931a609faf6	About The Bistro
+dlg:100:0:65535	805b99333896	Gold Edition v1.0
+dlg:100:3:65535	b1ee96a9feb5	The Bistro Gold Edition
+dlg:100:4:65535	51537a87cd89	Copyright (C) 1998\nWayi International Co., Ltd.
+dlg:130:title	478b5b9112cd	Floor Layout
+dlg:130:0:2	d52d86efaa62	Cancel
+dlg:130:3:65535	6f64eb24b9cf	Type:
+dlg:130:5:65535	d9f578dfe058	Waiter:
+dlg:130:6:1006	1d5393d3e697	Reserve
+dlg:130:9:65535	29c8066f919b	Item:
+dlg:130:11:1391	ffd8a43b6942	Decide where each waiter (dot) stands.\nIf you have 2+ waiters, assign each one tables, the register and seating.\n(Click on a triangle.)
+dlg:133:title	49d5334210c4	General Settings
+dlg:133:0:65535	f44965247faf	Background Music
+dlg:133:1:65535	13af49ab6561	Security
+dlg:133:2:65535	5a3f77b50f65	Business Hours
+dlg:133:3:65535	7041c079656d	:
+dlg:133:4:65535	9608a70165d3	~
+dlg:133:5:65535	7041c079656d	:
+dlg:133:14:65535	988793efaeea	Day Off
+dlg:133:17:65535	a4ac4684d15e	Air Conditioning
+dlg:133:22:65535	0a538e0f2ae3	Room temp:
+dlg:133:24:65535	e4e2aef8bc11	°C
+dlg:133:25:1032	0738d9edba00	Cameras
+dlg:133:26:1033	23cf2a7bd06a	Fire Safety
+dlg:133:27:1034	3cd71f7b9f79	Infrared Alarm
+dlg:133:28:1035	79e9b8f9dbc9	Guard Service
+dlg:133:31:65535	ec978b92aa5c	Waiter
+dlg:133:34:65535	c945fee27883	Waitress
+dlg:133:35:65535	3b9dc6ffc288	Uniforms
+dlg:134:title	8957279c564f	Change Exterior
+dlg:134:1:65535	cf1f607f4fcb	Exterior Style
+dlg:134:5:1006	a3c06c7da29a	Build
+dlg:134:6:65535	bce7d120d122	Entrance Style
+dlg:134:10:1007	a3c06c7da29a	Build
+dlg:134:13:65535	977426103c0f	Cost:
+dlg:134:14:65535	a053a1093017	Upkeep:
+dlg:134:15:65535	7edcc1061354	Work days:
+dlg:134:19:65535	55c146b6c293	d
+dlg:134:20:65535	977426103c0f	Cost:
+dlg:134:21:65535	a053a1093017	Upkeep:
+dlg:134:22:65535	7edcc1061354	Work days:
+dlg:134:26:65535	55c146b6c293	d
+dlg:135:title	f3accb4ff612	Change Interior
+dlg:135:1:65535	70d5d9118917	Interior Style
+dlg:135:5:1045	a3c06c7da29a	Build
+dlg:135:6:65535	223e898dbb25	Floor/Carpet Style
+dlg:135:10:1046	a3c06c7da29a	Build
+dlg:135:13:65535	977426103c0f	Cost:
+dlg:135:14:65535	a053a1093017	Upkeep:
+dlg:135:15:65535	7edcc1061354	Work days:
+dlg:135:19:65535	55c146b6c293	d
+dlg:135:20:65535	977426103c0f	Cost:
+dlg:135:21:65535	a053a1093017	Upkeep:
+dlg:135:22:65535	7edcc1061354	Work days:
+dlg:135:26:65535	55c146b6c293	d
+dlg:136:title	764990b66b64	Place Items
+dlg:136:1:65535	6b4ac4444d00	Decor / Table Sets
+dlg:136:2:65535	d45818e167bb	Storage
+dlg:137:title	632d07550dc0	Equipment
+dlg:137:1:65535	632d07550dc0	Equipment
+dlg:137:2:65535	cdf95cfe457f	Buy Security Equipment
+dlg:137:8:65535	0738d9edba00	Cameras
+dlg:137:9:65535	1e27d9a12705	¥400,000
+dlg:137:10:65535	4db1ed316347	Upkeep ¥5,000/mo
+dlg:137:11:65535	23cf2a7bd06a	Fire Safety
+dlg:137:12:65535	1e27d9a12705	¥400,000
+dlg:137:13:65535	4db1ed316347	Upkeep ¥5,000/mo
+dlg:137:14:65535	155c26c695ac	Infrared Alarm
+dlg:137:15:65535	fba40ec2a0ce	¥800,000
+dlg:137:16:65535	0da1da8a97b2	Upkeep ¥10,000/mo
+dlg:137:17:65535	e853ca8867d1	Guard Service
+dlg:137:18:65535	7de65b9dfffc	¥2,000,000
+dlg:137:19:65535	e1c50bcbb304	Upkeep ¥15,000/mo
+dlg:137:20:1006	d7e9aa3211e3	Buy
+dlg:137:21:1007	d7e9aa3211e3	Buy
+dlg:137:22:1008	d7e9aa3211e3	Buy
+dlg:137:23:1009	d7e9aa3211e3	Buy
+dlg:137:24:1321	d52d86efaa62	Cancel
+dlg:138:title	3564907d1b41	Location
+dlg:138:3:1006	9c3355d81065	Move Here
+dlg:138:8:65535	36798bf40172	Dep.
+dlg:138:9:65535	d7f27d33374b	Rent
+dlg:138:10:1331	129255f39e32	Location
+dlg:139:title	1245d1e5209c	Today's Data
+dlg:139:1:65535	c3faf2d2e676	(Guests/hour by type)
+dlg:139:2:65535	1158720fd6a6	Guests so far
+dlg:139:3:65535	14682c9189e4	Sales
+dlg:139:6:65535	0ccd042670c5	Today's Top Dishes\nBest 5
+dlg:139:7:1165	5b3b2e2dbe2b	Dish 1
+dlg:139:8:1167	5b3b2e2dbe2b	Dish 1
+dlg:139:9:1169	5b3b2e2dbe2b	Dish 1
+dlg:139:10:1171	5b3b2e2dbe2b	Dish 1
+dlg:139:11:1174	5b3b2e2dbe2b	Dish 1
+dlg:139:27:1303	7ef626615838	guests
+dlg:139:28:1305	7ef626615838	guests
+dlg:139:29:1306	7ef626615838	guests
+dlg:139:30:1308	7ef626615838	guests
+dlg:139:31:1310	7ef626615838	guests
+dlg:139:32:65535	f1d2a0ea42dc	Reservations (time, guests)
+dlg:139:33:65535	06c579c5c163	Stock
+dlg:139:35:65535	525b6faff68b	Gross
+dlg:140:title	2e0bf9996421	This Month's Data
+dlg:140:1:65535	de0f52215c54	(Guest types by weekday)
+dlg:140:2:65535	8223bb822e80	Guests to date
+dlg:140:3:65535	14682c9189e4	Sales
+dlg:140:6:65535	06c579c5c163	Stock
+dlg:140:8:65535	525b6faff68b	Gross
+dlg:140:10:65535	291c6592110d	Top 10 Guests
+dlg:140:31:65535	0244dae03bfe	Top 10 Dishes
+dlg:140:32:1165	5b3b2e2dbe2b	Dish 1
+dlg:140:33:1167	5b3b2e2dbe2b	Dish 1
+dlg:140:34:1169	5b3b2e2dbe2b	Dish 1
+dlg:140:35:1171	5b3b2e2dbe2b	Dish 1
+dlg:140:36:1174	5b3b2e2dbe2b	Dish 1
+dlg:140:37:1203	5b3b2e2dbe2b	Dish 1
+dlg:140:38:1205	5b3b2e2dbe2b	Dish 1
+dlg:140:39:1179	5b3b2e2dbe2b	Dish 1
+dlg:140:40:1184	5b3b2e2dbe2b	Dish 1
+dlg:140:41:1189	5b3b2e2dbe2b	Dish 1
+dlg:141:title	b0d1bf1b034d	Overall Data
+dlg:141:0:65535	275583cb9fb2	Total Guests
+dlg:141:2:65535	14682c9189e4	Sales
+dlg:141:4:65535	846ddeb06c20	Top 10 Dishes
+dlg:141:5:1165	5b3b2e2dbe2b	Dish 1
+dlg:141:6:1167	5b3b2e2dbe2b	Dish 1
+dlg:141:7:1169	5b3b2e2dbe2b	Dish 1
+dlg:141:8:1171	5b3b2e2dbe2b	Dish 1
+dlg:141:9:1174	5b3b2e2dbe2b	Dish 1
+dlg:141:15:1203	5b3b2e2dbe2b	Dish 1
+dlg:141:17:1205	5b3b2e2dbe2b	Dish 1
+dlg:141:19:1179	5b3b2e2dbe2b	Dish 1
+dlg:141:21:1184	5b3b2e2dbe2b	Dish 1
+dlg:141:23:1189	5b3b2e2dbe2b	Dish 1
+dlg:141:25:65535	06c579c5c163	Stock
+dlg:141:27:65535	525b6faff68b	Gross
+dlg:141:29:65535	291c6592110d	Top 10 Guests
+dlg:142:title	6975d057c89e	Popularity and Rating
+dlg:142:0:65535	e8fd21b3f52a	Gourmet magazine rating:
+dlg:142:2:65535	b8f830aabee9	ranking:
+dlg:142:3:65535	1fdc245803a5	Best ever:
+dlg:142:4:65535	b8f830aabee9	ranking:
+dlg:142:5:65535	1fdc245803a5	Best ever:
+dlg:142:10:65535	d63312ac54fa	 
+dlg:142:11:65535	d63312ac54fa	 
+dlg:142:12:65535	d63312ac54fa	 
+dlg:142:13:65535	d63312ac54fa	 
+dlg:142:14:65535	ad29bc757ecc	Mag. features:
+dlg:142:15:65535	15815a854604	TV features:
+dlg:142:18:65535	ee06b52d92eb	 
+dlg:142:19:65535	ee06b52d92eb	 
+dlg:142:20:65535	b720fd34a000	Top 5 Guests
+dlg:142:31:1327	3c627ee5de29	Kiba
+dlg:142:32:1329	3c627ee5de29	Kiba
+dlg:142:34:65535	ab3f113b692c	Locals' rating:
+dlg:142:35:65535	6586324a9b34	Visitors' rating:
+dlg:142:38:65535	9274838d299b	In the
+dlg:142:39:65535	9274838d299b	In the
+dlg:143:title	25076598ad20	Monthly Report
+dlg:143:1:65535	383f634db5cc	Balance for Month
+dlg:143:2:65535	35a45e528140	Income
+dlg:143:3:65535	14682c9189e4	Sales
+dlg:143:4:65535	aea3f14efd5a	Misc
+dlg:143:7:65535	835bc52971b6	Operating Costs
+dlg:143:8:65535	21e4f7a77b26	Food
+dlg:143:10:65535	730c6cb072c2	Payroll
+dlg:143:12:65535	d7f27d33374b	Rent
+dlg:143:14:65535	47dd5f5c6670	Power
+dlg:143:16:65535	96f55098631a	Supplies
+dlg:143:18:65535	aea3f14efd5a	Misc
+dlg:143:20:65535	9ab13dcbf32b	Claims
+dlg:143:22:65535	835bc52971b6	Overheads
+dlg:143:23:65535	444df19169c2	Top 10 Dishes
+dlg:143:24:1247	5f4a2627796a	Classic Hamburg Steak
+dlg:143:26:1250	5f4a2627796a	Classic Hamburg Steak
+dlg:143:28:1252	5f4a2627796a	Classic Hamburg Steak
+dlg:143:30:1255	5f4a2627796a	Classic Hamburg Steak
+dlg:143:32:1259	5f4a2627796a	Classic Hamburg Steak
+dlg:143:34:1261	5f4a2627796a	Classic Hamburg Steak
+dlg:143:36:1264	5f4a2627796a	Classic Hamburg Steak
+dlg:143:38:1266	5f4a2627796a	Classic Hamburg Steak
+dlg:143:40:1268	5f4a2627796a	Classic Hamburg Steak
+dlg:143:42:1272	5f4a2627796a	Classic Hamburg Steak
+dlg:143:44:65535	642cc0d0df20	Guests
+dlg:143:46:65535	74362384988d	Total Funds
+dlg:143:48:65535	6e16980e9af8	Profit
+dlg:143:49:65535	3da9a93d5078	Operating
+dlg:143:51:65535	4c3fc5c7e75d	Interest
+dlg:143:54:65535	c8cb0e2c4f34	Net Profit
+dlg:143:56:65535	b0dfa5c16d43	Change in Funds
+dlg:143:58:65535	ab44fd88354f	Other Expenses
+dlg:144:title	f6841a37d0ff	Set Up Menu
+dlg:144:12:1006	1d8b1de61dbc	Add to Menu
+dlg:144:13:1145	35e724f966d6	Remove
+dlg:144:14:1144	1a0ad8c60c40	Current Menu
+dlg:145:title	207cc7b9901a	Dish Settings
+dlg:145:2:65535	44a5611e385a	Name
+dlg:145:3:1150	9f786ebaf493	Minced Meat Cutlet II
+dlg:145:4:65535	5be141cef1e1	Type
+dlg:145:6:65535	82218ca4f4e8	Cost:
+dlg:145:8:65535	2d8528d399ef	Price:
+dlg:145:11:65535	b915525c3267	Cooked by:
+dlg:145:13:65535	37263531b335	Order qty:
+dlg:145:16:65535	bbdad5bdcb86	Size
+dlg:145:17:65535	818abdb0a634	Seasoning
+dlg:145:18:65535	4fe6d11edfa5	Standard time:
+dlg:145:20:1145	35e724f966d6	Remove
+dlg:145:21:1144	1a0ad8c60c40	Current Menu
+dlg:145:23:65535	bee0cec0fa54	Cook time:
+dlg:145:28:65535	3bd53b3b22fa	Quality
+dlg:145:29:65535	756c73c91cc6	In stock:
+dlg:146:title	d25a31fbc823	Develop New Dishes
+dlg:148:title	f0c7281f57a7	Staff List
+dlg:149:title	357630072edc	Waiter
+dlg:149:3:65535	04648376f5cc	Age:
+dlg:149:5:65535	c4cb290e6d51	Experience:
+dlg:149:6:65535	ecfd815e2cbf	Years with us:
+dlg:149:10:65535	6265a4a07968	 
+dlg:149:11:65535	cb8e6e938876	yrs
+dlg:149:12:65535	cb8e6e938876	yr
+dlg:149:13:65535	5c60ebb5cbf3	Wage/hr:
+dlg:149:16:65535	43c187dc584f	¥
+dlg:149:17:65535	e9e884e84721	Leave:
+dlg:149:20:65535	cefe5d6150c7	days/yr
+dlg:149:21:1111	c5993513d70f	Fire
+dlg:149:22:65535	9604cb0a3a58	Satisfaction:
+dlg:149:25:65535	96b26caad55f	mo
+dlg:150:title	f351f958ab51	Cook
+dlg:150:3:65535	04648376f5cc	Age:
+dlg:150:5:65535	c4cb290e6d51	Experience:
+dlg:150:6:65535	ecfd815e2cbf	Years with us:
+dlg:150:9:65535	6265a4a07968	 
+dlg:150:10:65535	cb8e6e938876	yrs
+dlg:150:11:65535	5c60ebb5cbf3	Wage/hr:
+dlg:150:14:65535	43c187dc584f	¥
+dlg:150:15:65535	e9e884e84721	Leave:
+dlg:150:18:65535	cefe5d6150c7	days/yr
+dlg:150:19:1111	c5993513d70f	Fire
+dlg:150:20:65535	9604cb0a3a58	Satisfaction:
+dlg:150:23:65535	cb8e6e938876	yr
+dlg:150:25:65535	96b26caad55f	mo
+dlg:151:title	bc449cbf8fef	Hire Waiter
+dlg:151:3:65535	04648376f5cc	Age:
+dlg:151:5:65535	c4cb290e6d51	Experience:
+dlg:151:6:65535	9c8d47ab452c	Asking/hr:
+dlg:151:10:65535	6265a4a07968	 
+dlg:151:11:65535	cb8e6e938876	yrs
+dlg:151:12:65535	43c187dc584f	yen
+dlg:151:14:1006	b7fb60bd1442	Hire
+dlg:152:title	abc07fdd19c9	Hire Cook
+dlg:152:3:65535	04648376f5cc	Age:
+dlg:152:5:65535	c4cb290e6d51	Experience:
+dlg:152:6:65535	9c8d47ab452c	Asking/hr:
+dlg:152:10:65535	6265a4a07968	 
+dlg:152:11:65535	cb8e6e938876	yrs
+dlg:152:12:65535	43c187dc584f	yen
+dlg:152:14:1006	b7fb60bd1442	Hire
+dlg:153:title	47821d502b94	Cleaning Status
+dlg:153:0:1006	726ac75c6031	Clean Restroom
+dlg:153:6:1116	db206ee692b9	Add Cleaner
+dlg:153:7:1117	5eab388f9f22	Remove Cleaner
+dlg:153:9:65535	ac92d300d79a	Shop dirt
+dlg:153:10:65535	16418db48c62	Clean
+dlg:153:13:65535	739fac193525	Restroom dirt
+dlg:153:14:65535	16418db48c62	Clean
+dlg:153:16:1144	f473a1cbcd5f	Roster
+dlg:153:17:65535	1423975efd5f	Every
+dlg:153:18:65535	7041c079656d	:
+dlg:153:19:65535	eafc9b11375c	Next cleaning:
+dlg:153:21:65535	66a7bb207179	(h:mm)
+dlg:154:title	3e005791026c	Cleaning Company
+dlg:154:1:1032	ce60bfdbe36d	Book Tomorrow
+dlg:154:2:65535	cdb4af1edcf0	Last cleaned
+dlg:154:4:65535	d658dad0d017	days ago
+dlg:154:5:1096	52b7bce8594f	Light Course
+dlg:154:6:1095	3f4bce6b85da	Every little corner gets cleaned\nand wiped spotless with a cloth.
+dlg:155:3:1100	d42ca2034a9b	Ginza
+dlg:155:4:1101	e83a4cf766de	PSD Bistro
+dlg:155:5:4294967295	dbc7f2bb8b9f	Funds:
+dlg:155:6:4294967295	11ad29609fd3	Guests today:
+dlg:155:7:4294967295	a05fc4ffe74c	Sales today:
+dlg:155:12:4294967295	43c187dc584f	yen
+dlg:155:13:4294967295	84cdb9b2f217	 
+dlg:155:14:4294967295	43c187dc584f	yen
+dlg:156:title	55a6c4f46aad	Restaurant Name
+dlg:156:1:2	d52d86efaa62	Cancel
+dlg:156:2:65535	ab512c23ad67	Shop name:
+dlg:157:title	515e854cac01	Restroom Cleaning Duty
+dlg:157:0:1	1ecaa0e4f239	Add
+dlg:157:1:2	d52d86efaa62	Cancel
+dlg:162:1:1148	0e2db40ce1f2	This is a test~
+dlg:162:3:50	27432139e530	Button2
+dlg:169:title	7dad28ef9091	Guest Status
+dlg:169:2:65535	be0725c93579	Temper
+dlg:169:4:65535	895edffae7dd	Party:
+dlg:169:5:65535	75dbb81c0413	State:
+dlg:169:6:65535	7ba08b38a556	Order
+dlg:169:10:65535	7ef626615838	guests
+dlg:169:11:1006	705163c439c8	Ask to Leave
+dlg:170:title	77dca2dc2800	Opening
+dlg:170:1:65535	3ed892e4941c	Morning! Let's open!
+dlg:170:3:65535	aae952f2a7a6	/
+dlg:170:5:65535	55c146b6c293	 
+dlg:170:6:1283	0a3c8ab054de	(Fri)
+dlg:170:7:1285	5d64884931ab	Cloudy
+dlg:170:8:65535	648b1ef975fa	Outside:
+dlg:170:9:65535	fff81e20b12c	Stock:
+dlg:170:11:65535	8d2ec1dddd1d	C
+dlg:170:13:65535	43c187dc584f	yen
+dlg:170:14:65535	baac51237b0c	Today's Reservations
+dlg:170:25:1303	7ef626615838	guests
+dlg:170:26:1305	7ef626615838	guests
+dlg:170:27:1306	7ef626615838	guests
+dlg:170:28:1308	7ef626615838	guests
+dlg:170:29:1310	7ef626615838	guests
+dlg:171:title	3201767b415c	Closing
+dlg:171:1:4294967295	0ece0e2d913f	Nice work! We're closed.
+dlg:171:2:4294967295	14758346e917	Notes
+dlg:171:3:4294967295	43908c5e7671	Guests today
+dlg:171:4:4294967295	359a1be4c57a	Sales today
+dlg:171:5:4294967295	a8ba6ed32814	Stock cost
+dlg:171:6:4294967295	5007ed9c6b6b	Gross profit
+dlg:171:7:4294967295	74ab47ab159f	Spend/guest
+dlg:171:9:4294967295	d63312ac54fa	 
+dlg:171:14:4294967295	43c187dc584f	yen
+dlg:171:15:4294967295	43c187dc584f	yen
+dlg:171:16:4294967295	43c187dc584f	yen
+dlg:171:17:4294967295	43c187dc584f	yen
+dlg:171:28:4294967295	188ef22f0988	Today's Top 5 Dishes
+dlg:172:title	b1ee96a9feb5	The Bistro
+dlg:173:title	09ea45bd5475	Loan
+dlg:173:0:65535	18bc46b36e9a	Credit limit:
+dlg:173:2:65535	66882dad7154	x10k yen
+dlg:173:3:65535	d54e875acc1c	3 years at 5% a year.
+dlg:173:5:65535	a82ee48e8d61	Amount
+dlg:173:6:1006	5068e700c6c9	Show Schedule
+dlg:173:7:65535	ce65c40a8934	Repayments
+dlg:173:8:65535	d2e60cbc3ec9	Monthly
+dlg:173:10:65535	43c187dc584f	yen
+dlg:173:11:65535	441cb2d4ae76	Mo. rate
+dlg:173:12:65535	1c2f960aacc5	Yr 1
+dlg:173:13:65535	86c53627bcb3	Yr 2
+dlg:173:14:65535	b0ca7a7e50da	Yr 3
+dlg:173:18:65535	43c187dc584f	yen
+dlg:173:19:65535	43c187dc584f	yen
+dlg:173:20:65535	43c187dc584f	yen
+dlg:173:21:1317	fe1f44cd5126	Borrow
+dlg:174:title	77a3810d43a7	Renovation
+dlg:174:0:65535	36a60c66232a	Restroom
+dlg:174:2:65535	724d73a3317e	Cost
+dlg:174:4:1006	ba9297d7346f	Renovate
+dlg:174:5:65535	9dc1f20fc3ca	Kitchen
+dlg:174:7:65535	724d73a3317e	Cost
+dlg:174:9:1007	ba9297d7346f	Renovate
+dlg:174:10:65535	53087bce8a89	Register
+dlg:174:12:65535	724d73a3317e	Cost
+dlg:174:14:1008	ba9297d7346f	Renovate
+dlg:174:15:65535	f68def4e72b2	Air Conditioning
+dlg:174:16:65535	724d73a3317e	Cost
+dlg:174:18:1009	ba9297d7346f	Renovate
+dlg:175:title	25076598ad20	Monthly Report
+dlg:175:2:4294967295	383f634db5cc	Balance for Month
+dlg:175:3:4294967295	35a45e528140	Income
+dlg:175:4:4294967295	14682c9189e4	Sales
+dlg:175:5:4294967295	aea3f14efd5a	Misc
+dlg:175:8:4294967295	74362384988d	Total Funds
+dlg:175:10:4294967295	835bc52971b6	Operating Costs
+dlg:175:11:4294967295	21e4f7a77b26	Food
+dlg:175:13:4294967295	730c6cb072c2	Payroll
+dlg:175:15:4294967295	d7f27d33374b	Rent
+dlg:175:17:4294967295	47dd5f5c6670	Power
+dlg:175:19:4294967295	96f55098631a	Supplies
+dlg:175:21:4294967295	aea3f14efd5a	Misc
+dlg:175:23:4294967295	9ab13dcbf32b	Claims
+dlg:175:25:4294967295	835bc52971b6	Overheads
+dlg:175:26:4294967295	6e16980e9af8	Profit
+dlg:175:27:4294967295	3da9a93d5078	Operating
+dlg:175:29:4294967295	4c3fc5c7e75d	Interest
+dlg:175:32:4294967295	c8cb0e2c4f34	Net Profit
+dlg:175:34:4294967295	444df19169c2	Top 10 Dishes
+dlg:175:35:1247	5f4a2627796a	Classic Hamburg Steak
+dlg:175:37:1250	5f4a2627796a	Classic Hamburg Steak
+dlg:175:39:1252	5f4a2627796a	Classic Hamburg Steak
+dlg:175:41:1255	5f4a2627796a	Classic Hamburg Steak
+dlg:175:43:1259	5f4a2627796a	Classic Hamburg Steak
+dlg:175:45:1261	5f4a2627796a	Classic Hamburg Steak
+dlg:175:47:1264	5f4a2627796a	Classic Hamburg Steak
+dlg:175:49:1266	5f4a2627796a	Classic Hamburg Steak
+dlg:175:51:1268	5f4a2627796a	Classic Hamburg Steak
+dlg:175:53:1272	5f4a2627796a	Classic Hamburg Steak
+dlg:175:55:4294967295	b0dfa5c16d43	Change in Funds
+dlg:175:57:4294967295	642cc0d0df20	Guests
+dlg:175:59:4294967295	ab44fd88354f	Other Expenses
+dlg:177:title	b2ae7a21b1b3	Commands
+dlg:177:1:2	d52d86efaa62	Cancel
+dlg:178:title	4dd9cea7e680	Local Magazine Ranking
+dlg:178:1:1096	54564b4d6abb	Ginza Life
+dlg:178:3:1206	4e0572e78108	This month: #11
+dlg:178:4:4294967295	15f0c04e63d5	Ranking
+dlg:178:5:1334	5d770cee2fed	The Bistro
+dlg:178:7:1336	5d770cee2fed	The Bistro
+dlg:178:9:1338	5d770cee2fed	The Bistro
+dlg:178:11:1340	5d770cee2fed	The Bistro
+dlg:178:13:1342	5d770cee2fed	The Bistro
+dlg:178:15:1344	5d770cee2fed	The Bistro
+dlg:178:17:1346	5d770cee2fed	The Bistro
+dlg:178:19:1348	5d770cee2fed	The Bistro
+dlg:178:21:1350	5d770cee2fed	The Bistro
+dlg:178:23:1352	5d770cee2fed	The Bistro
+dlg:178:25:1354	5d770cee2fed	The Bistro
+dlg:178:27:1356	5d770cee2fed	The Bistro
+dlg:178:29:1358	5d770cee2fed	The Bistro
+dlg:178:31:1360	5d770cee2fed	The Bistro
+dlg:178:33:1362	5d770cee2fed	The Bistro
+dlg:178:35:1364	5d770cee2fed	The Bistro
+dlg:178:37:1366	5d770cee2fed	The Bistro
+dlg:178:39:1368	5d770cee2fed	The Bistro
+dlg:178:41:1370	5d770cee2fed	The Bistro
+dlg:178:43:1372	5d770cee2fed	The Bistro
+dlg:178:45:4294967295	c2ef00c3647b	Your Results
+dlg:178:46:4294967295	4b53a4fb9ca5	Sales/mo
+dlg:178:48:4294967295	d63312ac54fa	 
+dlg:178:49:4294967295	c0011bf41b9b	Profit/mo
+dlg:178:51:4294967295	d63312ac54fa	 
+dlg:178:52:4294967295	275583cb9fb2	Guests
+dlg:178:54:4294967295	d63312ac54fa	 
+dlg:178:55:4294967295	a4af67c68c91	Sales
+dlg:178:57:4294967295	d63312ac54fa	 
+dlg:178:58:4294967295	53035b7cbe96	Local rating
+dlg:178:60:4294967295	d63312ac54fa	 
+dlg:178:61:4294967295	9e516ef1f058	Cooking
+dlg:178:63:4294967295	d63312ac54fa	 
+dlg:178:64:4294967295	116525a490c0	Waiter speed
+dlg:178:66:4294967295	d63312ac54fa	 
+dlg:179:title	454351b12fb4	City Magazine Ranking
+dlg:179:1:1096	54564b4d6abb	Ginza Life
+dlg:179:3:1206	4e0572e78108	This month: #11
+dlg:179:4:4294967295	15f0c04e63d5	Ranking
+dlg:179:5:1334	1571087e016a	The Bistro
+dlg:179:7:1336	1571087e016a	The Bistro
+dlg:179:9:1338	1571087e016a	The Bistro
+dlg:179:11:1340	1571087e016a	The Bistro
+dlg:179:13:1342	1571087e016a	The Bistro
+dlg:179:15:1344	1571087e016a	The Bistro
+dlg:179:17:1346	1571087e016a	The Bistro
+dlg:179:19:1348	1571087e016a	The Bistro
+dlg:179:21:1350	1571087e016a	The Bistro
+dlg:179:23:1352	1571087e016a	The Bistro
+dlg:179:25:1354	1571087e016a	The Bistro
+dlg:179:27:1356	1571087e016a	The Bistro
+dlg:179:29:1358	1571087e016a	The Bistro
+dlg:179:31:1360	1571087e016a	The Bistro
+dlg:179:33:1362	1571087e016a	The Bistro
+dlg:179:35:1364	1571087e016a	The Bistro
+dlg:179:37:1366	1571087e016a	The Bistro
+dlg:179:39:1368	1571087e016a	The Bistro
+dlg:179:41:1370	1571087e016a	The Bistro
+dlg:179:43:1372	1571087e016a	The Bistro
+dlg:179:45:4294967295	c2ef00c3647b	Your Results
+dlg:179:46:4294967295	4b53a4fb9ca5	Sales/mo
+dlg:179:48:4294967295	d63312ac54fa	 
+dlg:179:49:4294967295	c0011bf41b9b	Profit/mo
+dlg:179:51:4294967295	d63312ac54fa	 
+dlg:179:52:4294967295	275583cb9fb2	Guests
+dlg:179:54:4294967295	d63312ac54fa	 
+dlg:179:55:4294967295	a4af67c68c91	Sales
+dlg:179:57:4294967295	d63312ac54fa	 
+dlg:179:58:4294967295	53035b7cbe96	Local rating
+dlg:179:60:4294967295	d63312ac54fa	 
+dlg:179:61:4294967295	d62fedb8c036	Visitor rating
+dlg:179:63:4294967295	d63312ac54fa	 
+dlg:179:64:4294967295	9e516ef1f058	Cooking
+dlg:179:66:4294967295	d63312ac54fa	 
+dlg:179:67:4294967295	116525a490c0	Waiter speed
+dlg:179:69:4294967295	d63312ac54fa	 
+dlg:180:title	e3da8f8ce434	Gourmet Magazine Rating
+dlg:180:1:1096	84e8d73b6340	Gourmet
+dlg:180:4:4294967295	9b1131ec4522	You have
+dlg:180:6:4294967295	a4ff14e42aad	stars.
+dlg:180:7:4294967295	d01fe36f17bf	Needs Improvement
+dlg:180:8:1376	4b53a4fb9ca5	Sales/mo
+dlg:180:9:1378	c0011bf41b9b	Profit/mo
+dlg:180:10:1380	275583cb9fb2	Guests
+dlg:180:11:1382	cba0697a654b	Guests/mo
+dlg:180:12:1384	53035b7cbe96	Local rating
+dlg:180:13:1386	d62fedb8c036	Visitor rating
+dlg:180:14:1387	9e516ef1f058	Cooking
+dlg:180:15:1388	f2ecbe5b822b	Waiter speed
+dlg:180:16:1399	d2620924db2a	Reputation
+dlg:180:17:1390	4b8736e65abd	Best city rank
+dlg:180:18:1316	a4af67c68c91	Sales
+dlg:180:19:1315	727af5bf301a	Staff morale
+dlg:180:20:1391	d7fee7d4e55b	Best local rank
+dlg:180:21:1392	b0270eb2fb9e	Net/mo
+dlg:181:title	31a594bca5fb	Trial Version Notes
+dlg:182:title	42f7676c9d65	Financial Results
+dlg:182:0:65535	275583cb9fb2	Guests
+dlg:182:2:65535	a4af67c68c91	Sales
+dlg:182:4:65535	ae6993b29282	Expenses
+dlg:182:6:65535	c8cb0e2c4f34	Profit
+dlg:182:8:65535	02165b2ed690	(Monthly)
+dlg:182:9:65535	14682c9189e4	Sales
+dlg:182:10:65535	2701116ccfa4	Exp.
+dlg:182:11:65535	c8cb0e2c4f34	Profit
+dlg:182:12:65535	bea17e6d0023	Jan
+dlg:182:31:65535	14682c9189e4	Sales
+dlg:182:32:65535	2701116ccfa4	Exp.
+dlg:182:33:65535	c8cb0e2c4f34	Profit
+dlg:182:52:65535	b8b051a8c752	Feb
+dlg:182:53:65535	d264145c8f25	Mar
+dlg:182:54:65535	d8946f4c4047	Apr
+dlg:182:55:65535	4c40c6e62a91	May
+dlg:182:56:65535	26235c23a290	Jun
+dlg:182:57:65535	7e33268e4f4b	Jul
+dlg:182:58:65535	af58d1dab0f5	Aug
+dlg:182:59:65535	1b1571c51440	Sep
+dlg:182:60:65535	a0b5dfaa0080	Oct
+dlg:182:61:65535	ee8198771419	Nov
+dlg:182:62:65535	276290d08e11	Dec
+dlg:183:title	9dbb20f47ebc	Last Year's Results
+dlg:183:0:65535	275583cb9fb2	Guests
+dlg:183:2:65535	a4af67c68c91	Sales
+dlg:183:4:65535	ae6993b29282	Expenses
+dlg:183:6:65535	c8cb0e2c4f34	Profit
+dlg:183:8:65535	02165b2ed690	(Monthly)
+dlg:183:9:65535	14682c9189e4	Sales
+dlg:183:10:65535	2701116ccfa4	Exp.
+dlg:183:11:65535	c8cb0e2c4f34	Profit
+dlg:183:12:65535	bea17e6d0023	Jan
+dlg:183:31:65535	14682c9189e4	Sales
+dlg:183:32:65535	2701116ccfa4	Exp.
+dlg:183:33:65535	c8cb0e2c4f34	Profit
+dlg:183:52:65535	b8b051a8c752	Feb
+dlg:183:53:65535	d264145c8f25	Mar
+dlg:183:54:65535	d8946f4c4047	Apr
+dlg:183:55:65535	4c40c6e62a91	May
+dlg:183:56:65535	26235c23a290	Jun
+dlg:183:57:65535	7e33268e4f4b	Jul
+dlg:183:58:65535	af58d1dab0f5	Aug
+dlg:183:59:65535	1b1571c51440	Sep
+dlg:183:60:65535	a0b5dfaa0080	Oct
+dlg:183:61:65535	ee8198771419	Nov
+dlg:183:62:65535	276290d08e11	Dec
+dlg:184:title	3564907d1b41	Location
+dlg:184:3:1	9c3355d81065	Move Here
+dlg:184:8:65535	36798bf40172	Dep.
+dlg:184:9:65535	d7f27d33374b	Rent
+dlg:184:10:1331	129255f39e32	Location
+dlg:184:11:2	d52d86efaa62	Cancel
+str:103	1abe2a5f2e2b	%lu KB (Drive %c:)
+str:104	fbcfd754032e	Unknown
+str:105	f063de1b4342	Properties Test
+str:109	3d2a2e1902de	General Settings
+str:110	13d4afa810db	Restaurant Data
+str:111	9d90272a98e8	Cleaning
+str:112	ac56bdd8fc73	Dishes/Menu
+str:113	5a73d04b98bf	Staff
+str:128	4b9ae463e5f2	The Bistro\n\nbistro\nBistro Files (*.bis)\n.BIS\nbistro.Document\nbistro Document
+str:400	9e6671e57275	Arial
+str:401	198cad2093af	Movable items
+str:402	14bf180bc9db	Fixed items
+str:403	225bb2c6bbe7	Guests
+str:404	26152a97f307	Table
+str:405	53087bce8a89	Register
+str:406	9dc1f20fc3ca	Kitchen
+str:407	36a60c66232a	Restroom
+str:408	12aa6482ee30	Decoration
+str:409	13ae39861a23	Senior
+str:410	0c26f34aebf6	Middle-aged man
+str:411	e3214f833925	Middle-aged woman
+str:412	1e2139bb1d02	Salaryman
+str:413	a5a24c5051ed	Middle-aged couple
+str:414	c18e3e5920b4	Family
+str:415	0919d671b27c	Young salaryman
+str:416	f0339b2c34e0	Office lady
+str:417	313c9606fca7	Adult couple
+str:418	a2f195329150	Young man
+str:419	18289cc23aa9	Young woman
+str:420	49559b614599	Young couple
+str:421	22f157591107	High school boy
+str:422	c4a0ef51091a	High school girl
+str:423	2f340f6b204e	Student couple
+str:424	1f7c2747a4d2	Schoolchild
+str:425	aea3f14efd5a	Other
+str:426	4e95cbe0df6b	Mo
+str:427	faf3a19f572f	Tu
+str:428	dce7c0a1ac71	We
+str:429	c36439dd386c	Th
+str:430	d32bb518070b	Fr
+str:431	62c0219ac64b	Sa
+str:432	55c146b6c293	Su
+str:500	4fec1cdcf821	%1: Dar file not found.
+str:501	8b59e386f01c	%1: Visitor file not found.
+str:502	eb7367fee88d	%1: Cannot register this part.
+str:503	d180149c5d06	There are guests here, or the table hasn't been cleared yet.
+str:504	574368b83b39	%1: Screen definition file not found.
+str:505	08cdf5312546	Out of range.
+str:506	9e519effbc85	This area cannot be used.
+str:507	1c67fd84dbcc	Cannot overlap other items.
+str:508	05be7f9386a2	Empty seat.
+str:509	7c59f994bd34	Cannot open the global info file.
+str:510	1d5393d3e697	Reserve
+str:511	3f87b1a3d1ae	Unreserve
+str:512	0162a9d4b53f	Only tables and decorations can go in storage.
+str:513	523c3caf0b8b	Cannot place any more. It has already been placed.
+str:514	587e776f324d	You need at least one table set.
+str:515	83b130ccb942	There is no register.
+str:516	20e9349d21b8	There is no restroom.
+str:517	86da4e29079c	There is no kitchen.
+str:518	70b4de49ace0	Too many staff.
+str:519	221aad5957f6	You need at least one waiter.
+str:520	3630dbd02105	You need at least one cook.
+str:521	3bcbcf0fe89f	%1 guests.
+str:522	ea4de6d7fb9a	%1 group(s) waiting for a table.
+str:523	27d99fa303d1	The guests ordered %1.
+str:524	e29a2070e929	Total: %1.
+str:525	888f82b2097b	The guests are relaxed.
+str:526	032b3e9b871c	Enjoying the meal
+str:527	c16fc48735d7	Finished eating.
+str:528	1d771949a913	Still deciding
+str:529	dd895c4c9d3c	Ingredients purchased. Total cost: %1.
+str:530	6a983786562c	Not enough funds. Consider a loan or relocating.
+str:531	81ee58f184c4	No exterior wall selected.
+str:532	ca71eb251376	No entrance selected.
+str:533	770bf8eb4421	No interior wall selected.
+str:534	89779cafdba0	No floor selected.
+str:535	11b32e3dfdc8	This is not a file for The Bistro.
+str:536	5727728bde01	%1: Cannot open.
+str:537	c1a9d532a187	Syntax error.
+str:538	309d022b1339	Missing left-hand side.
+str:539	b7703202ad31	Invalid comparison operator.
+str:540	b7703202ad31	Invalid comparison operator.
+str:541	545b9224cec7	%1: Sound effect file not found.
+str:542	001cdb7728f7	0%.
+str:543	e8100586c518	The guests got angry and left.
+str:544	2407b47e6251	Is it too cold in here?
+str:545	b7368e29a2cb	Is it too hot in here?
+str:546	81f9ee2dbf20	The restroom looks too dirty.
+str:547	64ca0277adb2	The kitchen is swamped.
+str:548	d7452511a01a	%1 seems overwhelmed.
+str:549	3bcc6ac4bcb1	The restaurant is getting dirty. Consider hiring a cleaning company.
+str:550	f3ec1c365d6b	The restroom is too old to use. Replace or renovate it.
+str:551	5bdd0c9f4fc4	The restroom is too old to use, so we cannot open from tomorrow. Please replace or renovate it.
+str:552	b5b8ee2fcb32	The kitchen is too old to use. Replace or renovate it.
+str:553	3493cd87d829	The kitchen is too old to use, so we cannot open from tomorrow. Please replace or renovate it.
+str:554	9f0203a2b35e	The register is too old to use. Replace or renovate it.
+str:555	4a25a8509dfc	The register is too old to use, so we cannot open from tomorrow. Please replace or renovate it.
+str:556	22109b21a7e8	%1's satisfaction seems low.
+str:557	7a31e6f07a7d	%1 guests with a reservation will arrive in 30 minutes.
+str:558	d731ecaac753	Guests with a reservation have arrived. Seat them at their reserved table, quick!
+str:559	fd0c081d62c2	Guests with a reservation have arrived. Seat them at an empty table, quick!
+str:560	d356b3fba03d	Guests with a reservation have arrived, but we forgot to hold their table. They left angry.
+str:561	a791011e29a0	%1 is out of stock.
+str:562	d7c2faff6218	We have no soft drinks, and the guests were disappointed.
+str:563	8ad0ff4e5029	We have no %1, and the guests were disappointed.
+str:564	99c2e7ef8e6e	Beer
+str:565	b98a03243442	Red wine
+str:566	1f9b776e526d	White wine
+str:567	c3358f2d6636	The requested amount exceeds your credit limit. Loan denied.
+str:568	447e2d834fc5	Location file not found.
+str:569	0911979c08e4	No location selected.
+str:570	618e3b55ba6d	%1: Movie file not found.
+str:571	068a8bb6e67f	Please insert the CD-ROM.
+str:572	af5fbaa6c4f4	CD-ROM not found.
+str:573	18a7ed4edbb1	Already running.
+str:574	17df1e92628e	The menu needs at least one dish.
+str:575	49dc9c338f49	General Settings (Funds %s)
+str:576	7fd9b07d3169	Guests with a reservation arrived, but we weren't open yet. They left angry.
+str:577	ff892791ce32	A waiter can't reach a guest's seat. Please rearrange the tables.
+str:578	d71ea41c91a2	A waiter can't reach the waiting area. Please rearrange.
+str:579	7f24838f4e7f	A waiter can't reach the restroom. Please rearrange.
+str:580	2477dde66fa0	A waiter can't reach the register. Please rearrange.
+str:581	53e007242f34	A waiter can't reach the kitchen. Please rearrange.
+str:600	fd7136fd25fc	Delete this?
+str:602	84c6720f0716	If you relocate, your deposit is refunded in full, but you can no longer use your items. Continue?
+str:603	4264ea62f14e	The waiters' positions have been adjusted. Please check them.
+str:604	405e6ed1e9d8	Please set the opening time to 5:00 or later.
+str:605	2a8788c43f6a	Please set the last order time to 23:00 or earlier.
+str:606	1e576706d97a	You can be open at most 13 hours a day.
+str:607	34782e8bebb3	Please set the opening time before the last order time.
+str:608	d89248a34f1d	Really ask the guests to leave?
+str:609	14762728f0bb	This month: #%1
+str:610	56957bb5313f	Not ranked.
+str:611	67d1bcd231ae	Promoted!!
+str:612	bf1864753b63	No seats left.
+str:613	c7835eb3aff6	Every table and the register must have a waiter assigned.
+str:614	6040ff02deaf	The character '%1' cannot be used in a name.\nPlease enter a different name.
+str:615	443c88d87953	Cannot cancel
+str:900	a7eccd91ce3a	The trial version can only be played for three months.\nPlease buy the full version.
+str:901	a5fa71bf2078	'The Bistro Trial Version'\n\n* How to Start\n\nTo start The Bistro Trial Version,\nselect [The Bistro Trial Version] from the Programs menu.\n\n* Trial version limits (unlike the full version)\n\nI. You can only play for three months.\nII. You cannot save your progress.\nIII. Only a small part of the menus, staff, interior and exterior designs,\n   tables and chairs, BGM, etc. can be used.\n
+str:1000	754ea5ae89ef	(Sun)
+str:1001	41092ef9be9b	(Mon)
+str:1002	109238b15970	(Tue)
+str:1003	34887e5b6d04	(Wed)
+str:1004	ad28797e0019	(Thu)
+str:1005	0a3c8ab054de	(Fri)
+str:1006	8ec3a505594f	(Sat)
+str:1007	e6c9da68beda	Sunny
+str:1008	dbabc7c99036	Rain
+str:1009	5d64884931ab	Cloudy
+str:1010	b761cd228aab	Snow
+str:1011	aea3f14efd5a	Other
+str:20000	9c1e7208af16	Please enter at least 1 character.
+str:57600	2fa883c4efaf	Create a new document\nNew
+str:57601	17ce7cbe3af3	Open an existing document\nOpen
+str:57602	7f2afd87dd83	Close the active document\nClose
+str:57603	581e8340dcc0	Save the active document\nSave
+str:57604	22931a16da33	Save the active document with a new name\nSave As
+str:57605	02230b194658	Change the printing options\nPage Setup
+str:57606	7bd7568a64b6	Change the printer and printing options\nPrint Setup
+str:57607	5957c7d32482	Print the active document\nPrint
+str:57609	9120fa3aea79	Display full pages\nPrint Preview
+str:57616	5245879ef5ac	Open this document
+str:57617	5245879ef5ac	Open this document
+str:57618	5245879ef5ac	Open this document
+str:57619	5245879ef5ac	Open this document
+str:57620	5245879ef5ac	Open this document
+str:57621	5245879ef5ac	Open this document
+str:57622	5245879ef5ac	Open this document
+str:57623	5245879ef5ac	Open this document
+str:57624	5245879ef5ac	Open this document
+str:57625	5245879ef5ac	Open this document
+str:57626	5245879ef5ac	Open this document
+str:57627	5245879ef5ac	Open this document
+str:57628	5245879ef5ac	Open this document
+str:57629	5245879ef5ac	Open this document
+str:57630	5245879ef5ac	Open this document
+str:57631	5245879ef5ac	Open this document
+str:57632	5019d1223d08	Erase the selection\nErase
+str:57633	44e9066bc094	Erase everything\nErase All
+str:57634	6f912131aa58	Copy the selection and put it on the Clipboard\nCopy
+str:57635	388b1b1fdc54	Cut the selection and put it on the Clipboard\nCut
+str:57636	372110792bb3	Find the specified text\nFind
+str:57637	84950988d206	Insert Clipboard contents\nPaste
+str:57640	dfdf454216f7	Repeat the last action\nRepeat
+str:57641	5326e12365a0	Replace specific text with different text\nReplace
+str:57642	8057a64a5db7	Select the entire document\nSelect All
+str:57643	ad85df1ca41c	Undo the last action\nUndo
+str:57644	d3f63cc8ae85	Redo the previously undone action\nRedo
+str:57653	bf2a244082bc	Split the active window into panes\nSplit
+str:57664	1d99d02e1c31	Display program information, version number and copyright\nAbout
+str:57665	27e01326d19f	Quit the application, prompting to save documents\nExit
+str:57680	de7655685f50	Switch to the next window pane\nNext Pane
+str:57681	e58453388b78	Switch back to the previous window pane\nPrevious Pane
+str:59140	ee0ba33e8d8e	OVR
+str:59141	ec16027e382a	REC
+str:59142	bcdb6b264ec1	KANA
+str:59396	d2008fd40d7e	Show or hide the game info\nToggle Game Info
+str:61184	ae848385b19d	Change the window size
+str:61185	fc05608822fb	Change the window position
+str:61186	883b238e50f4	Reduce the window to an icon
+str:61187	a0af7934f5ba	Enlarge the window to full size
+str:61188	7f33c2d0c917	Switch to the next document window
+str:61189	3f2f145e08e7	Switch to the previous document window
+str:61190	9684d8e55639	Close the active window, prompting to save documents
+str:61202	b41662ae03b4	Restore the window to normal size
+str:61203	f6d5c8d88434	Activate Task List
+str:61445	a913796e6e85	Close print preview mode\nCancel Preview
+str:61699	94990ef8be59	Save changes to %1?
+dlginit:130:0	336568e16f78	(No one assigned)
+dlginit:133:0	ad99b64a0d96	None
+dlginit:133:1	67b75546cb4d	Monday
+dlginit:133:2	a63e14af8527	Tuesday
+dlginit:133:3	83c8408e7a8c	Wednesday
+dlginit:133:4	94e0c8042546	Thursday
+dlginit:133:5	4c4040f40a59	Friday
+dlginit:133:6	799f3fe338bb	Saturday
+dlginit:133:7	30edc66ea151	Sunday

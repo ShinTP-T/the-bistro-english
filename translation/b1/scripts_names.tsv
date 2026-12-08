@@ -1,0 +1,905 @@
+id	sha1	en
+Bgm/Music.bcl:3:0	9574c0eafd86	Mellow 1
+Bgm/Music.bcl:4:0	0e01ee43f6a9	Mellow 2
+Bgm/Music.bcl:5:0	a7e43919248e	Classical 1
+Bgm/Music.bcl:6:0	382f667a0fa5	Classical 2
+Bgm/Music.bcl:7:0	68eef7ca846c	Tropical 1
+Bgm/Music.bcl:8:0	7095db201c94	Dream Bistro
+Bgm/Music.bcl:9:0	9176604c4794	Pop
+Bgm/Music.bcl:10:0	69ff355daee5	Mood Ballad
+Bgm/Music.bcl:11:0	613938781d15	Tropical 2
+Bgm/Music.bcl:12:0	82176295b5f0	Rock 1
+Bgm/Music.bcl:13:0	cf23d37bb09a	Rock 2
+Bgm/Music.bcl:14:0	6bb61c4dfb67	Jazz
+Clean/Sample1.cln:10:0	d25c111e7ea0	Light Course
+Clean/Sample2.cln:10:0	cadf90996ade	Heavy Course
+Cook/Cook01.psn:10:0	ccd7925f59cb	Yasushi Hotta
+Cook/Cook01.psn:37:0	83f66db24246	Hamburg Steaks
+Cook/Cook01.psn:38:0	82d82acbd7ab	Pasta
+Cook/Cook02.psn:10:0	ec3030919826	Shigeto Okazaki
+Cook/Cook02.psn:31:0	82d82acbd7ab	Pasta
+Cook/Cook02.psn:32:0	58bd2a0eb62b	Fried Foods
+Cook/Cook03.psn:10:0	5f8c60080572	Masami Sawaguchi
+Cook/Cook03.psn:31:0	5ae86498b43d	Gratin/Doria
+Cook/Cook03.psn:32:0	d4f034db9800	Rice Dishes
+Cook/Cook04.psn:10:0	24124e246c22	Tomoko Horikiri
+Cook/Cook04.psn:31:0	ce63e3d14f77	Fried Foods
+Cook/Cook04.psn:32:0	b15bf9a2e24a	Hamburg Steaks
+Cook/Cook05.psn:10:0	6c73ae7492b7	Hae-hwan Lee
+Cook/Cook05.psn:31:0	069188792aef	Rice Dishes
+Cook/Cook05.psn:32:0	ce63e3d14f77	Fried Foods
+Cook/Cook06.psn:10:0	b10cde100b7b	Hideo Katsuragi
+Cook/Cook06.psn:31:0	eff48d746a46	Omelettes
+Cook/Cook06.psn:32:0	7290cc53d340	None
+Cook/Cook07.psn:10:0	b1af3b22f5be	Kazuya Yamagami
+Cook/Cook07.psn:31:0	ce63e3d14f77	Fried Foods
+Cook/Cook07.psn:32:0	0ae56a7bb688	Pasta
+Cook/Cook08.psn:10:0	8fbebda55003	Yoshika Usami
+Cook/Cook08.psn:31:0	0ae56a7bb688	Pasta
+Cook/Cook08.psn:32:0	7290cc53d340	None
+Cook/Cook09.psn:10:0	430366a94436	Peter Johnston
+Cook/Cook09.psn:31:0	6ebec508cf0e	Everything
+Cook/Cook09.psn:32:0	6ebec508cf0e	Everything
+Cook/Cook10.psn:10:0	94b10f9eadc5	Hitoshi Nagata
+Cook/Cook10.psn:31:0	069188792aef	Rice Dishes
+Cook/Cook10.psn:32:0	ce63e3d14f77	Fried Foods
+Cook/Cook11.psn:10:0	1d15a830debc	Takefumi Yanagisawa
+Cook/Cook11.psn:37:0	83f66db24246	Hamburg Steaks
+Cook/Cook11.psn:38:0	58bd2a0eb62b	Fried Foods
+Cook/Cook12.psn:10:0	980c4a59b07b	Kotaro Itoigawa
+Cook/Cook12.psn:37:0	57a5af33530c	Meat Dishes
+Cook/Cook12.psn:38:0	82d82acbd7ab	Pasta
+Cook/Cook13.psn:10:0	b7ae4c1ee088	Namiko Kawabata
+Cook/Cook13.psn:37:0	069188792aef	Rice Dishes
+Cook/Cook13.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook14.psn:10:0	cc7cf9f0d9ae	Kazue Mikado
+Cook/Cook14.psn:37:0	069188792aef	Rice Dishes
+Cook/Cook14.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook15.psn:10:0	3ceea4995dc9	Toshiharu Itsuki
+Cook/Cook15.psn:37:0	4e22d789fb89	Omelettes
+Cook/Cook15.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook16.psn:10:0	5ccce5026c1f	Saburo Shingashi
+Cook/Cook16.psn:37:0	ce63e3d14f77	Fried Foods
+Cook/Cook16.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook17.psn:10:0	edc43f5e928b	Susumu Oyama
+Cook/Cook17.psn:37:0	ce63e3d14f77	Fried Foods
+Cook/Cook17.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook18.psn:10:0	42344a3757d8	Masahide Tonomura
+Cook/Cook18.psn:37:0	82d82acbd7ab	Pasta
+Cook/Cook18.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook19.psn:10:0	5d75d1ac64a8	Daisuke Iwata
+Cook/Cook19.psn:37:0	069188792aef	Rice Dishes
+Cook/Cook19.psn:38:0	83f66db24246	Hamburg Steaks
+Cook/Cook20.psn:10:0	0c17d14a6c78	Ruri Ueshima
+Cook/Cook20.psn:37:0	82d82acbd7ab	Pasta
+Cook/Cook20.psn:38:0	069188792aef	Rice Dishes
+Entrance/R0ent12.itm:10:0	dc8a03afcabf	Amakusa No.55
+Entrance/R0ent13.itm:10:0	7c038a792cdb	Panel Stone
+Entrance/R3ent07.itm:10:0	c2ab66016a0a	Auto Door-01
+Entrance/R3ent14.itm:10:0	071bda2ae01a	Buona Sera
+Equitem/R0kit7.itm:12:0	3082b77bf6c0	Standard S2
+Equitem/R0reg5.itm:12:0	b8e8556555fa	Register-Standard
+Equitem/R0wc6.itm:12:0	1bd4b40b88c3	Toilet-Seseragi No.1
+Equitem/R1kit2.itm:12:0	3e7d080fcf99	Standard 13
+Equitem/R1kit8.itm:12:0	4c68352d8660	Standard S99
+Equitem/R1reg1.itm:12:0	13479bc5be80	Register-PSD01
+Equitem/R1wc1.itm:12:0	35b91e559872	Toilet-Seiryu Seven
+Equitem/R1wc5.itm:12:0	94e0b107d148	Toilet-Lucky-W
+Equitem/R1wc7.itm:12:0	dde226adc742	Toilet-Forest39
+Equitem/R3kit1.itm:12:0	498fbce18880	Standard 5
+Equitem/R3kit5.itm:12:0	7e170a4061bc	Wide SS
+Equitem/R3kit6.itm:12:0	4a778633c6c7	Wide JZ
+Equitem/R3reg2.itm:12:0	5039b4f88e62	Register-Lovely 77
+Equitem/R3reg3.itm:12:0	2aee4fed945f	Register-009
+Equitem/R3reg4.itm:12:0	5d4c31ec0652	Register-Flat 1
+Equitem/R3wc2.itm:12:0	8f26899e1005	Toilet-Forest Scent No.5
+Equitem/R3wc3.itm:12:0	f1f1fff448a9	Toilet-PSD No.5
+Equitem/R3wc4.itm:12:0	c6cabe02a593	Toilet-'Hibiki'
+Floor/R0flo12.itm:6:0	e4c6956f6565	Dark Silhouette
+Floor/R1flo01.itm:6:0	94a9894c13c0	Plain Wood
+Floor/R3flo04.itm:6:0	dcb02def31e0	Bronze Chip
+Floor/R3flo06.itm:6:0	39c61e90d27b	Cool Blue
+Floor/R3flo15.itm:6:0	6fd528442c6f	Velvet Ring
+Menu/Menu1.mcl:1:0	767aac6d6e84	Hamburg Steaks
+Menu/Menu1.mcl:2:0	82d82acbd7ab	Pasta
+Menu/Menu1.mcl:3:0	4e22d789fb89	Omelettes
+Menu/Menu1.mcl:4:0	e859861920e6	Fried Foods
+Menu/Menu1.mcl:5:0	069188792aef	Rice Dishes
+Menu/Menu1.mcl:6:0	5ae86498b43d	Gratin/Doria
+Menu/Menu1.mcl:7:0	1a5712f52b77	Meat Dishes
+Menu/Menu1.mcl:8:0	27e522b68c78	Others
+Menu/Menu1.mcl:9:0	7798ec7775d8	Alcohol
+Menu/Menu1.mcl:10:0	0d216fe30ef5	Soft Drinks
+Menu/Menu1.mcl:11:0	de23393c716c	Specials
+Menu/Menu1.mcl:12:0	48bd8cd8424d	Dream Dishes
+Menu/J1/R0j1-01.men:10:0	c06bfd18d674	Classic Hamburg Steak
+Menu/J1/R1j1-02.men:10:0	1c05e8991eed	Cheese Hamburg Steak
+Menu/J1/R1j1-03.men:10:0	2f68e313f2de	German Hamburg Steak
+Menu/J1/R3j1-04.men:10:0	1f76c57ff735	Daikon Hamburg Steak
+Menu/J1/R3j1-05.men:10:0	bbb10121404d	Pumpkin Hamburg Steak
+Menu/J1/R3j1-06.men:10:0	ebdedaf5257f	Tomato Hamburg Steak
+Menu/J1/R3j1-07.men:10:0	28b81a741218	Mushroom Hamburg Steak
+Menu/J1/R3j1-08.men:10:0	2375519c21af	Hamburg and Fried Shrimp
+Menu/J10/R0j10-01.men:10:0	a65c06fe4589	Hot Coffee
+Menu/J10/R0j10-02.men:10:0	39d6ccbe50a8	Orange Juice
+Menu/J10/R0j10-05.men:10:0	02dcf8307f14	Black Tea
+Menu/J10/R1j10-03.men:10:0	e6cb71af544d	Wild Grape Juice
+Menu/J10/R1j10-04.men:10:0	87ac1d4449ee	Iced Coffee
+Menu/J10/R4j10-06.men:10:0	7d81124140ec	Mixed Juice
+Menu/J11/R3j11-01.men:10:0	8fd3bed3ef8d	Meat
+Menu/J11/R3j11-06.men:10:0	7695db8e70b6	Mystery Dish
+Menu/J11/R4j11-02.men:10:0	7877148fce28	Chef's Special Fry
+Menu/J11/R4j11-03.men:10:0	403409890c1d	Chef's Special Pilaf
+Menu/J11/R4j11-04.men:10:0	a3ad76c79599	Chef's Seafood Doria
+Menu/J11/R4j11-05.men:10:0	6f363528e160	Chef's Potage
+Menu/J11/R4j11-07.men:10:0	42a5d22babd5	Legendary Dish
+Menu/J12/R6j12-01.men:10:0	48bd8cd8424d	Dream Dish
+Menu/J2/R0j2-02.men:10:0	4ea9cec94eb4	Spaghetti Meat Sauce
+Menu/J2/R1j2-01.men:10:0	407f6801cd93	Napolitan Spaghetti
+Menu/J2/R1j2-06.men:10:0	acc29e46cdae	Salmon Lasagna
+Menu/J2/R3j2-03.men:10:0	bfa28038a4df	Sausage Spinach Pasta
+Menu/J2/R3j2-04.men:10:0	3c6bd45d6caa	Linguine Vongole
+Menu/J2/R3j2-05.men:10:0	7bf5092b9832	Tomato Spaghettini
+Menu/J2/R3j2-07.men:10:0	9d1b4ea58536	Squid Ink Spaghetti
+Menu/J2/R3j2-08.men:10:0	0daf60a8a078	Spinach Cheese Pasta
+Menu/J2/R3j2-09.men:10:0	afa57d899d20	Fresh Tomato Fettuccine
+Menu/J2/R3j2-10.men:10:0	20c00a2e8e20	Japanese-Style Pasta
+Menu/J2/R3j2-11.men:10:0	73ddc41f7e0b	Spicy Seafood Pasta
+Menu/J2/R3j2-12.men:10:0	152d2ef716bb	Natto Spaghetti
+Menu/J2/R3j2-13.men:10:0	eccff8106060	Pasta Primavera
+Menu/J3/R0j3-01.men:10:0	4e22d789fb89	Plain Omelette
+Menu/J3/R3j3-02.men:10:0	93fd2c3a465e	Hayashi Omelette Rice
+Menu/J3/R3j3-03.men:10:0	daf343f1d14c	Curry Omelette Rice
+Menu/J3/R3j3-04.men:10:0	13a0c13b3e48	Cheese Omelette Rice
+Menu/J4/R0j4-06.men:10:0	9f145c86b4b4	Beef Croquettes
+Menu/J4/R1j4-03.men:10:0	3bf2009450df	Pork Loin Cutlet
+Menu/J4/R1j4-05.men:10:0	18886cbe24f3	Fried Cod
+Menu/J4/R3j4-01.men:10:0	a7438ae7558a	Fried Shrimp
+Menu/J4/R3j4-02.men:10:0	4002f7f747dd	Crab Cream Croquettes
+Menu/J4/R3j4-04.men:10:0	2f21765da2a4	Minced Meat Cutlet
+Menu/J4/R3j4-07.men:10:0	ed97c3587530	Fried Oysters
+Menu/J4/R3j4-08.men:10:0	eb7575796064	Fried Pork Ribs
+Menu/J4/R3j4-09.men:10:0	9785d36b907d	Fried Crab and Shrimp
+Menu/J4/R3j4-10.men:10:0	0b2df7edbfe1	Seafood Fry Trio
+Menu/J4/R3j4-11.men:10:0	9279d868d761	Pork Fillet Cutlet
+Menu/J5/R0j5-01.men:10:0	925b2afb941d	Pork Curry
+Menu/J5/R1j5-03.men:10:0	493b01a363cc	Hayashi Rice
+Menu/J5/R1j5-05.men:10:0	6e4f685cc37d	Chicken Rice
+Menu/J5/R3j5-02.men:10:0	23f7daf4a865	Vegetable Curry
+Menu/J5/R3j5-04.men:10:0	51d9330a3919	Beef Curry
+Menu/J5/R3j5-06.men:10:0	f39fe97b85e4	Mixed Pilaf
+Menu/J5/R3j5-07.men:10:0	0bcb88855d91	Shrimp Pilaf
+Menu/J5/R3j5-08.men:10:0	b09709575f12	Pork Cutlet Curry
+Menu/J6/R0j6-05.men:10:0	d583cd9d79ff	Macaroni Gratin
+Menu/J6/R1j6-01.men:10:0	2d8b9e2d2373	Meat Doria
+Menu/J6/R3j6-02.men:10:0	1bfde83ed13c	Chicken Doria
+Menu/J6/R3j6-03.men:10:0	3144ae5a5f45	Shrimp Gratin
+Menu/J6/R3j6-04.men:10:0	c16d2fb75004	Shrimp Doria
+Menu/J6/R3j6-06.men:10:0	1f3811cc9967	Seafood Doria
+Menu/J6/R3j6-07.men:10:0	6a54339f1880	Dragon King Gratin
+Menu/J6/R3j6-08.men:10:0	87a2e489033d	Vegetable Gratin
+Menu/J7/R0j7-03.men:10:0	17a4fcbb5959	Sirloin Steak
+Menu/J7/R1j7-05.men:10:0	fb324d625867	Roast Beef
+Menu/J7/R1j7-07.men:10:0	b04611c358e4	Ginger Pork
+Menu/J7/R3j7-01.men:10:0	5af0acb7a518	Herb Roast Chicken
+Menu/J7/R3j7-02.men:10:0	b15bb99d347b	Short Ribs in Red Wine
+Menu/J7/R3j7-04.men:10:0	01331f9e0255	Chicken Saute
+Menu/J7/R3j7-06.men:10:0	7699f93e30bd	Oven-Roasted Lamb
+Menu/J8/R0j8-04.men:10:0	faf45e10675c	Sandwich
+Menu/J8/R1j8-02.men:10:0	25300d20dbf0	Beef Stew
+Menu/J8/R3j8-01.men:10:0	eac0866930fb	Cabbage Rolls
+Menu/J8/R3j8-03.men:10:0	7c87b771566d	Strawberries and Cream
+Menu/J8/R3j8-05.men:10:0	52a7e1293d90	Seafood Pizza
+Menu/J8/R3j8-06.men:10:0	8230706d71f2	Combination Pizza
+Menu/J9/R0j9-01.men:10:0	b05ba16a2fbe	Lager Beer
+Menu/J9/R0j9-02.men:10:0	8b7be44f2f6d	Red Wine
+Menu/J9/R0j9-03.men:10:0	af96d0bfdb96	White Wine
+Spot/Local.mag:6:0	1583e3e8e368	Tokyo Runner
+Spot/Local.mag:14:0	6cd9593e7c00	Heave-Ho Shokudo
+Spot/Local.mag:15:0	0ff822366f66	Shinisedo
+Spot/Local.mag:16:0	594e8e9aa3fb	The German
+Spot/Local.mag:18:0	1059d8e3d04e	Koryori Wada
+Spot/Local.mag:19:0	e42edd0206bc	Mari's Yakitori
+Spot/Local.mag:20:0	0ca4848e4b7f	Luna Sea-do
+Spot/Local.mag:21:0	2dcbebdc09da	Heiheiken
+Spot/Local.mag:23:0	1b1fd3aaafbc	Mouthwatering-do
+Spot/Local.mag:24:0	9bbf9346a021	Edokko
+Spot/Local.mag:25:0	f36b21c3f658	McDanold's
+Spot/Local.mag:26:0	26d5b3b4310b	Little Yoshoku Shop
+Spot/Local.mag:27:0	75d4ce643111	The Original Restaurant
+Spot/Local.mag:28:0	2d7e010a9f94	Beard Lee's Pork Rice
+Spot/Local.mag:30:0	630438911be1	Western Breeze
+Spot/Local.mag:31:0	544ecd56fcac	Giant Steak
+Spot/Local.mag:32:0	1832c22e2ca9	Blue House Restaurant
+Spot/Local.mag:33:0	79220f653a71	Restaurant Kiri
+Spot/Local.mag:34:0	da805fbe08ce	Yamanakatei
+Spot/Local.mag:35:0	74b21375d2e8	Cooking King
+Spot/Local.mag:36:0	fd8721881a1d	Gyoza Sakichi
+Spot/Local.mag:37:0	0abf8b4db3b4	Diamond Shokudo
+Spot/Local.mag:38:0	bfca90b948d3	Russian Food Bagovsky
+Spot/Local.mag:39:0	983d74ef2a95	Vitamin Gekiretsuken
+Spot/Local.mag:40:0	c13a608dec8e	Koimo's Place
+Spot/Local.mag:41:0	8d20f49ce817	Old Lee's Patties
+Spot/Local.mag:42:0	03d935a5cb14	Yoshoku Come-Again
+Spot/Local.mag:43:0	3097f24c7a30	Cafe Gekiga Year One
+Spot/Local.mag:44:0	8716a60a7d29	Ganko Ramen
+Spot/Local.mag:45:0	e2bbdbd21530	Izakaya Mannendoko
+Spot/Local.mag:46:0	e9e1aa980dd5	Literati Cafe Gakurai
+Spot/Local.mag:47:0	3a463f7ac90c	Domi-Nope's Pizza
+Spot/Local.mag:48:0	bb7628823920	Quick Fry-ken
+Spot/Local.mag:49:0	b22d6fb79650	Guts Cuisine
+Spot/Local.mag:50:0	e16992b9a479	Hana Shokudo
+Spot/Local.mag:51:0	6281200ac8ca	Gokai Yoshoku
+Spot/Local.mag:52:0	2eaa02baf215	Kaijoten
+Spot/Local.mag:53:0	27561c0af500	Mamma Mia Pasta
+Spot/R0spot16.spt:10:0	08876d15361a	Kiba
+Spot/R1spot13.spt:10:0	6293b0616a8f	Takadanobaba
+Spot/R1spot5.spt:10:0	2fac1be6de32	Akihabara
+Spot/R2spot4.spt:10:0	e6e814c79b81	Kanda
+Spot/R2spot8.spt:10:0	cd3312be5380	Shinbashi
+Spot/R3spot1.spt:10:0	f6120d2d6ebb	Ginza 4-chome
+Spot/R3spot10.spt:10:0	43adc7c9849f	Odaiba
+Spot/R3spot11.spt:10:0	a03b36399b41	Aoyama
+Spot/R3spot12.spt:10:0	256ec2a68989	Asakusa
+Spot/R3spot14.spt:10:0	9377e144aae1	Ebisu
+Spot/R3spot15.spt:10:0	cd40b223ee66	Kichijoji
+Spot/R3spot2.spt:10:0	8f59f609d1d0	Shibuya
+Spot/R3spot3.spt:10:0	ba67d5547081	Otemachi
+Spot/R3spot6.spt:10:0	5803b86db57f	Roppongi
+Spot/R3spot7.spt:10:0	6141a9fa1fe6	Ikebukuro
+Spot/R3spot9.spt:10:0	e20bc95b46e4	Shinjuku Nishiguchi
+Spot/S10_bak.fig:12:0	f022d46941df	Odaiba Shop
+Spot/S11_bak.fig:12:0	3c471cecf15c	Aoyama Shop
+Spot/S12_bak.fig:12:0	2d396e7a10c6	Asakusa Shop
+Spot/S13_bak.fig:12:0	8415f43dd3eb	Takadanobaba Shop
+Spot/S14_bak.fig:12:0	28352418e8a7	Ebisu Shop
+Spot/S15_bak.fig:12:0	a3cf513135d0	Kichijoji Shop
+Spot/S16_bak.fig:12:0	668d82be4c97	Kiba Shop
+Spot/S1_bak.fig:12:0	56cbc3ea644f	Ginza Shop
+Spot/S2_bak.fig:12:0	7da533f56782	Shibuya Shop
+Spot/S3_bak.fig:12:0	997aff8ccbda	Otemachi Shop
+Spot/S4_bak.fig:12:0	7ba4ec79bcca	Kanda Shop
+Spot/S5_bak.fig:12:0	4c6131274f89	Akihabara Shop
+Spot/S6_bak.fig:12:0	2e680d0064fc	Roppongi Shop
+Spot/S7_bak.fig:12:0	b13efe758d15	Ikebukuro Shop
+Spot/S8_bak.fig:12:0	3ca034a7ab35	Shinbashi Shop
+Spot/S9_bak.fig:12:0	c40e86fb4dd5	Shinjuku Nishiguchi Shop
+Spot/Spot1.mag:6:0	3d2e448cddcc	Ginza Life
+Spot/Spot1.mag:14:0	f63369ea7841	Star Shokudo
+Spot/Spot1.mag:15:0	8c5f8a538d9f	Restaurant Koike
+Spot/Spot1.mag:16:0	cc6ef3854493	Takagi Yoshoku
+Spot/Spot1.mag:17:0	099b31d689de	Yoshoku Hall Mine
+Spot/Spot1.mag:18:0	c9abd4e02c3a	Miyasaka's Kitchen
+Spot/Spot1.mag:19:0	fb33f4382dfe	Okhotsk
+Spot/Spot1.mag:20:0	76879aa2c1bf	Chu-Chu-ya
+Spot/Spot1.mag:21:0	c101716137a7	Butter-do
+Spot/Spot1.mag:22:0	12f496db9394	Yoshoku King
+Spot/Spot1.mag:23:0	c856004cf6a3	Climber-tei
+Spot/Spot1.mag:24:0	977b550cdfbc	Restaurant Apec
+Spot/Spot1.mag:25:0	70c81fd2e18f	Nippon Gourmet Ginza
+Spot/Spot1.mag:26:0	08f34dd11c2d	Yoshoku Angel
+Spot/Spot1.mag:27:0	a073940426f1	Passion Boy
+Spot/Spot1.mag:28:0	e10ee226182a	Blue Beach
+Spot/Spot1.mag:29:0	14ac17c75bdb	Young Power Ginza
+Spot/Spot1.mag:30:0	7d678c69ca4d	Asakuraya
+Spot/Spot1.mag:32:0	fcd220d4a5aa	Pony Shokudo
+Spot/Spot1.mag:33:0	d401c9c44c2b	Stuffed-Silly No.1
+Spot/Spot1.mag:34:0	f9c129bfd551	Hot Pot
+Spot/Spot1.mag:35:0	45a43a920572	Sakuma Yoshoku
+Spot/Spot1.mag:36:0	3fa79d3727b0	Kurahashi Kitchen
+Spot/Spot1.mag:37:0	ab37013137da	Kenchucky Chicken
+Spot/Spot1.mag:38:0	82a8b63d8f46	Kisuiya
+Spot/Spot1.mag:39:0	aad672348c7f	Samurai Honpo
+Spot/Spot1.mag:43:0	cc172f0a5172	Watanabe Shokudo
+Spot/Spot1.mag:44:0	5b1d7cb80e07	Hamburg-do Ginza
+Spot/Spot1.mag:46:0	b01eb5424cb6	Restaurant Lisbon
+Spot/Spot1.mag:48:0	70ba9047827f	Yamagishi Ryoriten
+Spot/Spot1.mag:49:0	5be1f26780ef	Fu-Fu-tei
+Spot/Spot1.mag:50:0	9ce7788b1db2	Olive Oil Pasta
+Spot/Spot1.mag:51:0	ccd89767c9c9	Toma Yoshokuya
+Spot/Spot1.mag:53:0	2dec4721e6dc	Restaurant Penicillin
+Spot/Spot10.mag:6:0	8ccfec04e175	Odaiba Club
+Spot/Spot10.mag:14:0	3549b5ddbe8c	Ichiban Yoshokuya
+Spot/Spot10.mag:15:0	3f9360eefb8c	Popeye the Sailor
+Spot/Spot10.mag:16:0	969b4ca7fa10	Bistro Horai
+Spot/Spot10.mag:17:0	df1446ecdbb6	21st Century Restaurant
+Spot/Spot10.mag:19:0	a65a2bed378e	Yoshoku Tiger
+Spot/Spot10.mag:21:0	3b173e6bcdbb	Planet Hollyhouse
+Spot/Spot10.mag:23:0	cbf3f870b5cf	Kawamura Shokudo
+Spot/Spot10.mag:24:0	5e8963b47370	Yoshoku Tamba Goto
+Spot/Spot10.mag:26:0	0528190bf567	Yomido
+Spot/Spot10.mag:29:0	c9a5bf9ec535	Rainbow Restaurant
+Spot/Spot10.mag:30:0	50e7c8e65074	Yoshoku Panda
+Spot/Spot10.mag:31:0	bbf91bb729de	Nippon Yoshoku Papaya
+Spot/Spot10.mag:32:0	11cc0e48c545	Tobita Diner
+Spot/Spot10.mag:33:0	08f3a6852d33	Ogawa Seiyoken
+Spot/Spot10.mag:34:0	4346c50addf2	America-ya
+Spot/Spot10.mag:35:0	38d7b4b75d45	Nordic Gourmet Helsinki
+Spot/Spot10.mag:36:0	ac86f9fc8750	Toyodo
+Spot/Spot10.mag:37:0	b5a72aa3599a	Yoshoku Hall
+Spot/Spot10.mag:38:0	11260bbc9bcf	World Yoshoku Hall
+Spot/Spot10.mag:39:0	e67787f85320	Tokyoken
+Spot/Spot10.mag:40:0	4ca4a86e9048	Korean Ryotei
+Spot/Spot10.mag:41:0	93b66e76bd49	Little Tsai's Place
+Spot/Spot10.mag:42:0	2f41eb16f75d	Yoshoku Aegean
+Spot/Spot10.mag:43:0	23a6afa7c04c	Yoro-no-Ryu
+Spot/Spot10.mag:44:0	1c225eb0aa13	Yuyakedo
+Spot/Spot10.mag:45:0	309e4ad4db87	Cafe Umi
+Spot/Spot10.mag:46:0	26d5b3b4310b	Little Yoshoku Shop
+Spot/Spot10.mag:48:0	1bf7205557f7	St. Mary
+Spot/Spot10.mag:49:0	e8c11bc10ea7	Nightclub
+Spot/Spot10.mag:50:0	1752384071b8	Kowloon-ken
+Spot/Spot10.mag:51:0	821de7f46093	Tomato Empire
+Spot/Spot10.mag:52:0	f386a7fe5fc2	Kiddie Shokudo
+Spot/Spot10.mag:53:0	a54c75a03126	Restaurant Onodera
+Spot/Spot11.mag:6:0	4c5b735dbe52	Aoyama Life
+Spot/Spot11.mag:14:0	1de6c5d88eb2	House Husband's House
+Spot/Spot11.mag:15:0	e2c8cbc0cbf5	Blitz Yoshoku
+Spot/Spot11.mag:16:0	cbf630bf9566	Yoshoku La La La
+Spot/Spot11.mag:17:0	51d3fcea7f46	Washoku Edokko
+Spot/Spot11.mag:18:0	eccd1571eb61	Yoshoku Club Willie
+Spot/Spot11.mag:19:0	f98995ca5a70	Yoshinoya Honpo
+Spot/Spot11.mag:20:0	c38633953a22	Gourmetism
+Spot/Spot11.mag:21:0	f7726361d4bf	Takadaya
+Spot/Spot11.mag:22:0	5937c3af316f	Ishidaan
+Spot/Spot11.mag:23:0	e019014f2c16	Man Shokudo
+Spot/Spot11.mag:24:0	385545bbde33	Kido
+Spot/Spot11.mag:25:0	878bcb0bad9b	Rairaitei
+Spot/Spot11.mag:26:0	e7eb1364eb79	Mankindo
+Spot/Spot11.mag:27:0	7be794bb7c53	The Matador
+Spot/Spot11.mag:28:0	5ff65df853ee	The Voyager
+Spot/Spot11.mag:31:0	881a37884152	Kim White Restaurant
+Spot/Spot11.mag:32:0	89aebfa29287	Big Wheels Shokudo
+Spot/Spot11.mag:33:0	3ec429d4d9ae	Restaurant Gal
+Spot/Spot11.mag:34:0	42f1036993f6	Come-Eat Restaurant
+Spot/Spot11.mag:35:0	83441bae1c12	Gourmet Heaven
+Spot/Spot11.mag:36:0	255071781e85	Rairaiken
+Spot/Spot11.mag:37:0	2a1d632d1734	Yomeiken Aoyama Main
+Spot/Spot11.mag:39:0	960dc6cb7d6b	Come Again
+Spot/Spot11.mag:40:0	ba9c54d4f522	Celebration Shokudo
+Spot/Spot11.mag:41:0	9ea47b7e12bb	Yoshoku Dotodamashii
+Spot/Spot11.mag:42:0	d85d146e6ae6	Seishun Shokudo
+Spot/Spot11.mag:44:0	e03d50da523d	Yoshoku Manhattan
+Spot/Spot11.mag:45:0	7a7900e0eb16	Gourmet Third Man
+Spot/Spot11.mag:46:0	df0e9959897c	Our Restaurant
+Spot/Spot11.mag:47:0	c70ffdf4cd9d	The Mild
+Spot/Spot11.mag:48:0	6603f8769d2a	Big Bite Shokudo
+Spot/Spot11.mag:50:0	6f1960827f26	Yang No.1
+Spot/Spot11.mag:52:0	523d672e64fd	Blue Beer Sea
+Spot/Spot11.mag:53:0	6da7b3d03e61	Kitten Forest
+Spot/Spot12.mag:6:0	ac6ef40e9bb9	Asakusa Info Book
+Spot/Spot12.mag:14:0	dc64840c2c76	Yoshoku Theater
+Spot/Spot12.mag:15:0	d112ca428b91	Old Rokku
+Spot/Spot12.mag:16:0	512ca7b1e41c	Asakusa House
+Spot/Spot12.mag:17:0	512e30fe544b	Umeya
+Spot/Spot12.mag:18:0	e6bccba07d8a	Tsugaru Asakusa
+Spot/Spot12.mag:19:0	ee40dd76ca26	Restaurant Kinzo
+Spot/Spot12.mag:20:0	974547861686	Taro Shokudo
+Spot/Spot12.mag:21:0	98283c76f102	Buddha Jumps the Wall
+Spot/Spot12.mag:22:0	cde7d546b425	Asakusa Gingintei
+Spot/Spot12.mag:23:0	d44465b0cd6b	Rotarin
+Spot/Spot12.mag:24:0	7d873071a469	Five-Man Shokudo
+Spot/Spot12.mag:25:0	db34490028db	Enka Shokudo
+Spot/Spot12.mag:26:0	3bd6dded7c3d	Yoshoku France
+Spot/Spot12.mag:27:0	8c73478c988c	Pink Flower Shokudo
+Spot/Spot12.mag:28:0	04bb04ba0370	Satsuki
+Spot/Spot12.mag:29:0	dd49cc0d2ed5	Midori-beya
+Spot/Spot12.mag:30:0	88c626bde9f5	Ajisai
+Spot/Spot12.mag:31:0	0d8ca3ea4559	Red Brick Castle
+Spot/Spot12.mag:32:0	2f838b23e5ff	Kirin Cafe
+Spot/Spot12.mag:35:0	2dcfbd54bc09	Asakusa Shiniseya
+Spot/Spot12.mag:36:0	38f2a87e9325	Hakuchuken
+Spot/Spot12.mag:37:0	f0c9f0242b8b	Cafe Pure Love Diary
+Spot/Spot12.mag:38:0	2e3b32eebb4b	Hikarian
+Spot/Spot12.mag:40:0	eb3d6ad082ec	Windsor Village
+Spot/Spot12.mag:41:0	2829dfa1906a	Allure
+Spot/Spot12.mag:42:0	59653b52baa4	Taishu Shokudo
+Spot/Spot12.mag:43:0	532e8ccbe877	Asakusa Ichiban
+Spot/Spot12.mag:44:0	d6d9c0012e1c	Kinka Restaurant
+Spot/Spot12.mag:45:0	4ee7afc46654	Yoshoku Kid
+Spot/Spot12.mag:46:0	1d2543a19a7b	Asakusa Ramen
+Spot/Spot12.mag:47:0	68104143d9c4	Hatsuyuki
+Spot/Spot12.mag:48:0	b60fbc024014	Hamburg Oniyama
+Spot/Spot12.mag:49:0	ca649ae82a7f	Fox Shop
+Spot/Spot12.mag:50:0	16d85f96cb8d	Sugihara Kitchen
+Spot/Spot12.mag:51:0	22481d658ba7	Gourmet Inuyama
+Spot/Spot12.mag:52:0	f2bc99ad34f9	Angel-ya
+Spot/Spot12.mag:53:0	ec3f41e77c03	LemondED Asakusa
+Spot/Spot13.mag:6:0	20308aee192d	Baba Countdown
+Spot/Spot13.mag:14:0	a049c7dd1a73	Student Shokudo
+Spot/Spot13.mag:15:0	e82ff5b32215	Baba Restaurant
+Spot/Spot13.mag:17:0	a588bfa282fb	Taste of First Love
+Spot/Spot13.mag:18:0	156b93215657	Yoshoku Kokan
+Spot/Spot13.mag:19:0	0a1dbacb5eff	Mimi Yoshoku Kokan
+Spot/Spot13.mag:20:0	0eeaef843969	Music Shokudo
+Spot/Spot13.mag:21:0	f786ea1f5215	Hamburg Shokudo
+Spot/Spot13.mag:22:0	5904d834f879	Real Yummy
+Spot/Spot13.mag:23:0	5201e87e840c	Formosa
+Spot/Spot13.mag:24:0	24f09585cf87	Yoshoku Man
+Spot/Spot13.mag:25:0	1a623d131f9d	Gomoku-ya
+Spot/Spot13.mag:26:0	cfb8d96e0fd6	Genkiya
+Spot/Spot13.mag:27:0	0c9e884f53df	Manly Restaurant
+Spot/Spot13.mag:28:0	d17950672340	Kawanari Shokudo
+Spot/Spot13.mag:29:0	3b79317e2a29	Fujita Shokuji
+Spot/Spot13.mag:30:0	0640309d1de0	Wonderful Shokudo
+Spot/Spot13.mag:31:0	4a7bbc8014c8	Yoshoku Jude
+Spot/Spot13.mag:34:0	26ae5357da37	Country Yoshoku
+Spot/Spot13.mag:35:0	ec2b2002fe10	Baba-jin
+Spot/Spot13.mag:36:0	9158d621a1e4	Rocket Boy
+Spot/Spot13.mag:37:0	c5e34aa3d2a6	Kankaro Yoshoku
+Spot/Spot13.mag:38:0	cbfcc62b034f	Kurenai Tennyo
+Spot/Spot13.mag:39:0	5b48ae6506e3	Ishi no Hohoemi
+Spot/Spot13.mag:40:0	1020cff8ae79	Fin de Siecle Cuisine
+Spot/Spot13.mag:41:0	34e394223106	Stateless Cuisine
+Spot/Spot13.mag:42:0	4dc319124f2e	Ozoku Zaemon
+Spot/Spot13.mag:45:0	fabf6d66f2eb	Ryori Daikokuten
+Spot/Spot13.mag:46:0	5a9034bc910d	Stone Age Cuisine
+Spot/Spot13.mag:47:0	c6054d78bffb	Campus Cuisine Sakuma
+Spot/Spot13.mag:48:0	fe192f8ba237	Julius Caesar
+Spot/Spot13.mag:49:0	c0309062e18e	Fujishima Shokudo
+Spot/Spot13.mag:50:0	00133ed071c7	Kyoto Cuisine Jesy
+Spot/Spot13.mag:51:0	5408171b4ba2	Italian Kaiseki
+Spot/Spot13.mag:52:0	bc524c2493e0	Lawson Cafe
+Spot/Spot13.mag:53:0	12b8c66863d7	Young Folks Restaurant
+Spot/Spot14.mag:6:0	4175faba811b	Ebisu Town
+Spot/Spot14.mag:14:0	0fcbff5ea0e9	Kuro's Inn
+Spot/Spot14.mag:16:0	a3983f84dea5	Maru-Maru-ken
+Spot/Spot14.mag:17:0	e5306688af3d	Yoshoku Blue Dog
+Spot/Spot14.mag:18:0	2818e7aacc77	Totto-chan's Place
+Spot/Spot14.mag:19:0	b9502d58da56	Ginzamaru Ebisu
+Spot/Spot14.mag:20:0	edb0e2e4a394	Restaurant Horin
+Spot/Spot14.mag:21:0	7cb525a578d9	Hercules
+Spot/Spot14.mag:22:0	71aa4b9f1175	Condor
+Spot/Spot14.mag:23:0	a88df5087e2c	Momomusume
+Spot/Spot14.mag:25:0	2f84e8ea977d	Cindy's European Cuisine
+Spot/Spot14.mag:26:0	83ef66771e25	Restaurant Chih-ming
+Spot/Spot14.mag:27:0	568ac04af589	Yoshoku Peaceful
+Spot/Spot14.mag:28:0	4f258f2274a0	Cafe Touch Ebisu
+Spot/Spot14.mag:29:0	b35bae0489ec	Ebisuken
+Spot/Spot14.mag:30:0	b11788a2ab93	Seishun Kissa Yuyaken
+Spot/Spot14.mag:31:0	563a8255f302	Mild Daijin Ebisu
+Spot/Spot14.mag:32:0	c8c556eb0a0b	Shota's Sushi
+Spot/Spot14.mag:33:0	b0351a9197f9	Italian Cuisine
+Spot/Spot14.mag:35:0	221099976fbc	Yoshoku Number One
+Spot/Spot14.mag:39:0	e763f17fc928	Ushiwakamaru
+Spot/Spot14.mag:40:0	0e41854847b9	Benkei
+Spot/Spot14.mag:41:0	38c5e2d1a90c	Jamaica House
+Spot/Spot14.mag:42:0	bd41cd609802	Mike Mike
+Spot/Spot14.mag:43:0	3ccdc9824a1f	Tachibana Shokujidokoro
+Spot/Spot14.mag:44:0	4a610f83283e	Mitsuhashi Shokudo
+Spot/Spot14.mag:45:0	5d2171b343a4	Kiyoharu's Hamburg
+Spot/Spot14.mag:46:0	e992975929ca	Suzuki Shinya
+Spot/Spot14.mag:47:0	a978cb4d6fbd	Hitotoki Restaurant
+Spot/Spot14.mag:48:0	863dac87e23a	Wafu European Cuisine
+Spot/Spot14.mag:49:0	f4c1c78dadd4	Genki Shokudo
+Spot/Spot14.mag:50:0	2bfba7f2cab9	Queen British Cuisine
+Spot/Spot14.mag:51:0	680992c0ce17	Italian Noble
+Spot/Spot14.mag:53:0	e4cb609c9604	Black Rose Clan Ebisu
+Spot/Spot15.mag:6:0	944feb88ae9f	Kichijoji Club
+Spot/Spot15.mag:15:0	811cdd0dc045	Gourmet Kamikaze
+Spot/Spot15.mag:17:0	4122caefadb2	Russian Food Tchaikovsky
+Spot/Spot15.mag:18:0	28a870c16296	Yoshoku Do Re Mi
+Spot/Spot15.mag:20:0	bdbcfb16afed	Uncle George
+Spot/Spot15.mag:21:0	c66d492e219a	Genius Bang Bang
+Spot/Spot15.mag:22:0	f658bd07fb32	Japan Home Run
+Spot/Spot15.mag:23:0	f588c60c0338	Keika European Cuisine
+Spot/Spot15.mag:24:0	70f991613743	Taro Mediterranean
+Spot/Spot15.mag:25:0	c5e4f1180e6e	Yoshinoya
+Spot/Spot15.mag:26:0	4ee7afc46654	Yoshoku Kid
+Spot/Spot15.mag:27:0	e9d77d288402	Hamburg Demon Lord
+Spot/Spot15.mag:28:0	630f720b8e36	Little Lover Restaurant
+Spot/Spot15.mag:29:0	d77ea834bd3c	Restaurant of Love
+Spot/Spot15.mag:30:0	80a432017faf	Onibaba Kichijoji
+Spot/Spot15.mag:31:0	9dc36304e8d5	Hamburg Taisho
+Spot/Spot15.mag:32:0	f1765e01c2f4	Daijin
+Spot/Spot15.mag:33:0	b0d296761b03	Gorgeous Cuisine Ritsuko
+Spot/Spot15.mag:34:0	5c6f39b25a9a	Shojin Yoshoku Heikichi
+Spot/Spot15.mag:35:0	55ab95ae8bfc	Oolong Pasta Saburo
+Spot/Spot15.mag:36:0	15ae098ce522	Wagyu Kawaya
+Spot/Spot15.mag:37:0	9690f9f4a5e9	Restaurant Kazuya
+Spot/Spot15.mag:38:0	7c6b4d84e706	Ryuichi's Little Shop
+Spot/Spot15.mag:40:0	3d325c123b18	Steak-kichi
+Spot/Spot15.mag:41:0	189545ddebd2	My Old Mom
+Spot/Spot15.mag:42:0	40f47242605c	French Cuisine Candy
+Spot/Spot15.mag:43:0	6907cb00ab09	Italian Cuisine Bene
+Spot/Spot15.mag:45:0	5bf9b19e5dc0	Nobu's Place
+Spot/Spot15.mag:46:0	6e9df5a1546d	Love Nest
+Spot/Spot15.mag:47:0	f52959ff22f6	Cafe Long Distance
+Spot/Spot15.mag:48:0	e8dc32f8c2aa	Kusaba
+Spot/Spot15.mag:50:0	ab96877a508f	Mexican Cuisine
+Spot/Spot15.mag:51:0	9924904beb99	World Cuisine Bonbonken
+Spot/Spot15.mag:52:0	bbec555b4780	Yoshoku Asia
+Spot/Spot15.mag:53:0	40cc5620867b	Bell Indian Cuisine
+Spot/Spot16.mag:6:0	205e1fe30d0d	Kiba Flash
+Spot/Spot16.mag:14:0	6cc86352026c	Restaurant Sei
+Spot/Spot16.mag:15:0	60f412c22ce1	Happy-tei
+Spot/Spot16.mag:16:0	6c5ca34f5c4d	Koharu's Kitchen
+Spot/Spot16.mag:17:0	c1e986d2979a	Shiohama Spaghetti
+Spot/Spot16.mag:18:0	ebf6a22d4ed5	Reiro
+Spot/Spot16.mag:19:0	90b25b0bd53f	Original Yoshoku Kathy
+Spot/Spot16.mag:21:0	f3398882cc1a	Restaurant Thank You
+Spot/Spot16.mag:22:0	fad75f3e4875	Tengu Ramen
+Spot/Spot16.mag:23:0	813481461e44	Stubborn Old Man's Place
+Spot/Spot16.mag:24:0	ab1eb74487e8	Restaurant Grace
+Spot/Spot16.mag:25:0	a5eccc85bff8	Saifuken
+Spot/Spot16.mag:26:0	6b16cb5db4c1	Izakaya Dozaemon
+Spot/Spot16.mag:27:0	0732a6d98ec5	Pasta Hikoroku
+Spot/Spot16.mag:28:0	0b0c7fec37f0	Little Deep-Fry Witch
+Spot/Spot16.mag:29:0	d225fcd757a1	New Century Restaurant
+Spot/Spot16.mag:30:0	9d79b8b3f607	Sweet Coffee House
+Spot/Spot16.mag:31:0	50c0451f568b	Yoshoku First Love
+Spot/Spot16.mag:32:0	c7ebb97bd89a	Taisho Yoshokuken
+Spot/Spot16.mag:33:0	bf0c0cca3297	Authentic Gourmet
+Spot/Spot16.mag:34:0	74d205d1d171	Kinkinken Shiohama
+Spot/Spot16.mag:35:0	da19785a1444	Akira's Place
+Spot/Spot16.mag:36:0	b18921139382	Old Huang's Beef Noodles
+Spot/Spot16.mag:37:0	5bb90f02cded	Omurice Teppo Yaro
+Spot/Spot16.mag:38:0	81bbe50bc979	Restaurant Daimajin
+Spot/Spot16.mag:39:0	b0372704bf63	Shocxx Shokudo
+Spot/Spot16.mag:40:0	b242b050e8a5	Teishoku Player
+Spot/Spot16.mag:41:0	3ae68e7d4711	Subaru Restaurant
+Spot/Spot16.mag:42:0	d820d6aa6420	Ippatsutei
+Spot/Spot16.mag:43:0	edebeadfebb9	Senren Yoshoku
+Spot/Spot16.mag:44:0	a6c2ac038e1a	Ali Baba Kiba
+Spot/Spot16.mag:45:0	3b5df4f0e4d7	Teishoku Koban
+Spot/Spot16.mag:46:0	fd0bdf0dc0a9	Kushiyakitei
+Spot/Spot16.mag:47:0	adf0d763acb0	Coffee Break House
+Spot/Spot16.mag:48:0	ce86e7645a0a	Black Rose Hall
+Spot/Spot16.mag:50:0	1b64406adad0	European Cuisine Madam
+Spot/Spot16.mag:51:0	2f83fb632c1e	Buongiorno Mediterranean
+Spot/Spot16.mag:52:0	21f4b2b1a6e6	Yoshoku Map
+Spot/Spot16.mag:53:0	5c20b67b0087	Russian Food Truckovsky
+Spot/Spot2.mag:6:0	36ce0a0550ca	Shibuya Love
+Spot/Spot2.mag:14:0	ea5e15143ccc	Funky-tei
+Spot/Spot2.mag:15:0	2f11965201bd	Go Go Honpo Shibuya
+Spot/Spot2.mag:16:0	29b4226f877c	Bistro Hiro No.1
+Spot/Spot2.mag:17:0	d4e035c0631e	Flyin' V Shibuya
+Spot/Spot2.mag:18:0	33817224ef10	Mamboken Shibuya
+Spot/Spot2.mag:20:0	561240b1752e	Daisukeya
+Spot/Spot2.mag:21:0	e2c55b3cb51b	Western Cafe KLA
+Spot/Spot2.mag:22:0	ef49662ef5fd	Little Tanuki
+Spot/Spot2.mag:23:0	fca2e2a9fba8	Seiyo Ryori Gen Shibuya
+Spot/Spot2.mag:24:0	43655497dc27	Restaurant Baroque
+Spot/Spot2.mag:25:0	993368d5db98	Yoshoku Chame
+Spot/Spot2.mag:26:0	a3b5eff11659	Yamamori Shokudo
+Spot/Spot2.mag:27:0	19650de7a3ad	Arashi
+Spot/Spot2.mag:28:0	9062b58f17dc	Midoribayashi
+Spot/Spot2.mag:29:0	f9386b530e89	Aka Tombo
+Spot/Spot2.mag:30:0	a2c09ac7d502	Firefly Yoshoku
+Spot/Spot2.mag:31:0	cd6adf4a9a3a	Kisuiya Shibuya
+Spot/Spot2.mag:32:0	307d4bf9cf1d	Kabochatei Shibuya
+Spot/Spot2.mag:33:0	009ae24fba44	Tomita Yoshokuya
+Spot/Spot2.mag:34:0	5b7c1375bff7	PSD Shokudo
+Spot/Spot2.mag:35:0	ce79ff38e6c4	Shibitei
+Spot/Spot2.mag:37:0	f9b0c4bb5151	Koimo Shibuya
+Spot/Spot2.mag:38:0	90b396b1c407	Ozaraya Shokudo Shibuya
+Spot/Spot2.mag:39:0	61d8ea0d6782	Robinson Yoshokuya
+Spot/Spot2.mag:40:0	f20cd1dcb81a	Restaurant Aloha
+Spot/Spot2.mag:41:0	1fb8a54f5c0b	Hot Hot Shibuya
+Spot/Spot2.mag:43:0	91023ebfec14	Gourmet Room
+Spot/Spot2.mag:44:0	e2d7883b3294	Honjo's Kitchen
+Spot/Spot2.mag:45:0	a3983f84dea5	Maru-Maru-ken
+Spot/Spot2.mag:46:0	cd87179d9528	Summer House Hashimoto
+Spot/Spot2.mag:47:0	8ac2c2ce5671	Dublin
+Spot/Spot2.mag:49:0	cdd80874e083	Yoshoku Ramenia
+Spot/Spot2.mag:51:0	b5a72aa3599a	Yoshoku Hall
+Spot/Spot2.mag:52:0	cc423816c1e0	Yoshoku Pub King
+Spot/Spot2.mag:53:0	4ff71f4fc654	Yoyo-tei Shibuya
+Spot/Spot3.mag:6:0	f12d68e105d6	Otemachi Now
+Spot/Spot3.mag:14:0	6df73b4aeb12	Hyper Yoshoku Tetsu
+Spot/Spot3.mag:15:0	cd4f19ba9764	Hanamura Honpo
+Spot/Spot3.mag:16:0	c84a60f8fd91	Restaurant Kawamura
+Spot/Spot3.mag:17:0	a9b268bed320	D's Table
+Spot/Spot3.mag:18:0	4c2daee81797	Nomiya Sisters' Kitchen
+Spot/Spot3.mag:19:0	b57e4ced950d	Tokyo Yoshokudo Otemachi
+Spot/Spot3.mag:20:0	0f247cbf4b1f	Nippon Yoshoku Ichitaro
+Spot/Spot3.mag:21:0	a5a63c104e68	Yoshoku Dome Otemachi
+Spot/Spot3.mag:22:0	87a5fdf17402	Spice Otemachi
+Spot/Spot3.mag:23:0	6e27e0707deb	Yoshoku Mambo
+Spot/Spot3.mag:24:0	a5726f7421c2	Penguin Shokujiya
+Spot/Spot3.mag:25:0	ed1f23abf18f	Yoshoku Time
+Spot/Spot3.mag:27:0	6de91030b2eb	Shoka Honpo
+Spot/Spot3.mag:30:0	1e0e1aae18fe	Yoshoku Quick
+Spot/Spot3.mag:31:0	0500d045137e	Tokyo Ryutei Otemachi
+Spot/Spot3.mag:32:0	d663b26ff437	Strawberry Yoshoku
+Spot/Spot3.mag:33:0	a6244752f870	Tenryu
+Spot/Spot3.mag:34:0	81447b645eb6	Restaurant Ai
+Spot/Spot3.mag:35:0	fcbb6e3f25d3	Seiyo Ryori
+Spot/Spot3.mag:36:0	3cec3dd61dd5	Kofuku Gourmet
+Spot/Spot3.mag:37:0	2d3f9702b731	Calorie Shokudo
+Spot/Spot3.mag:38:0	4b3be78b7d98	Yoshoku Senka-sha
+Spot/Spot3.mag:39:0	b785ff4580b4	Mana-tei
+Spot/Spot3.mag:40:0	d80fa8adc938	Cafe Omiya
+Spot/Spot3.mag:41:0	cbb5f6c07a3d	Yoshokumiya Otemachi
+Spot/Spot3.mag:42:0	1a2cf3dc78d9	Yoshokuya Bangles
+Spot/Spot3.mag:43:0	f645f166e92b	Yoshoku Salon Nishijima
+Spot/Spot3.mag:44:0	cea602cf6586	Nippon Aji Shokudo
+Spot/Spot3.mag:45:0	6c953b5aba00	The Sun Otemachi
+Spot/Spot3.mag:46:0	f04bdb948d70	Hamlet
+Spot/Spot3.mag:47:0	295ab181cae9	Lassie Yoshoku
+Spot/Spot3.mag:48:0	ba3df51064dc	Beef Cuisine Perfect
+Spot/Spot3.mag:49:0	987b0ca7115c	Yoshoku Sub
+Spot/Spot3.mag:50:0	0d1031a79ad7	Rococo Rose Hall
+Spot/Spot3.mag:51:0	a6118dd4ebfa	100-Yen Restaurant Joe
+Spot/Spot3.mag:52:0	b42d1d62f58a	Otemachi Yoshokutei
+Spot/Spot3.mag:53:0	200b5325cb22	The Kitchen
+Spot/Spot4.mag:6:0	2cdccaf2ccdd	Kanda Guide
+Spot/Spot4.mag:14:0	34f283b7f881	Big Eater House Champion
+Spot/Spot4.mag:15:0	b149c12ce648	The Little Prince
+Spot/Spot4.mag:16:0	845546a1861f	Diana Shokudo
+Spot/Spot4.mag:17:0	7b67adf6c012	Mankantei
+Spot/Spot4.mag:19:0	d6a49bc4daed	American Steakhouse
+Spot/Spot4.mag:20:0	fec2aa25acdf	Western Teishokuya
+Spot/Spot4.mag:22:0	afc5b7f005a0	Kanto Yoshoku Union No.4
+Spot/Spot4.mag:24:0	4135002dd8d2	Taisho House
+Spot/Spot4.mag:25:0	2fb80288e415	Shogakutei
+Spot/Spot4.mag:26:0	dbd7dc69d14e	Yoshoku Hollywood
+Spot/Spot4.mag:28:0	ffa6314f5381	Tokyo Rose
+Spot/Spot4.mag:29:0	5ec4c441ccc3	London Bridge Cuisine
+Spot/Spot4.mag:30:0	1dcc54e2b3ad	Mars Kanda
+Spot/Spot4.mag:32:0	c655661eefbe	Yoshokudo Orion
+Spot/Spot4.mag:33:0	96fe2e80d971	Itaria Cuisine
+Spot/Spot4.mag:34:0	ad888d595c4f	British Kitchen Den
+Spot/Spot4.mag:35:0	293be0f4d464	Yoshoku Beethoven
+Spot/Spot4.mag:36:0	6203159016a0	Yeemar's Kanda
+Spot/Spot4.mag:37:0	06f1625d7947	Yoshoku Happy End
+Spot/Spot4.mag:38:0	bf42765af2ab	Ishikura Yoshokutei
+Spot/Spot4.mag:39:0	7fb04357b0df	Yoshoku Box
+Spot/Spot4.mag:40:0	dd505480a29d	Hakurai Cafe Oda
+Spot/Spot4.mag:41:0	679b80cc9a3a	Restaurant Kuroki
+Spot/Spot4.mag:42:0	fe2464fd5d11	Dai-Nippon Tokyodo
+Spot/Spot4.mag:43:0	4718bf4b03e9	Surprise Kitchen Kanda
+Spot/Spot4.mag:44:0	4ae179c0a904	Western Dinner Pandora
+Spot/Spot4.mag:45:0	10349c9fd927	Hiroyuki Restaurant
+Spot/Spot4.mag:46:0	828dee3b0f4b	Steak Heaven Shogun
+Spot/Spot4.mag:48:0	5d05b161eb43	Restaurant Ikeda
+Spot/Spot4.mag:49:0	09e41291b28b	Yoshoku Kalajan
+Spot/Spot4.mag:50:0	5171c191fbdc	Yoshoku Gold Medal
+Spot/Spot4.mag:51:0	0d746a234eed	Ginza Yoshoku
+Spot/Spot4.mag:52:0	ea14e67db401	Redhead Restaurant
+Spot/Spot4.mag:53:0	9142d026f664	Meiji Sogyodo
+Spot/Spot5.mag:6:0	caeb2d556120	My Akihabara
+Spot/Spot5.mag:17:0	18e5c2bc3e12	Yoshoku Kissa Clean
+Spot/Spot5.mag:18:0	3f69f8e4065b	Everybody's Seiyotei
+Spot/Spot5.mag:19:0	dacd1588b372	Yoshoku People Akihabara
+Spot/Spot5.mag:20:0	bd6df597a1f7	Shiroki Music Restaurant
+Spot/Spot5.mag:21:0	9e2f3b0aac08	Florida Kitchen
+Spot/Spot5.mag:22:0	76a717293977	Taishu Western Cuisine
+Spot/Spot5.mag:25:0	ceae0e9e9fdd	Hahatei Honpo
+Spot/Spot5.mag:26:0	8a53455025d2	Hachikumaan
+Spot/Spot5.mag:27:0	c2ed5c2e5c8e	Tiger Granny
+Spot/Spot5.mag:28:0	5280324724a2	Daisuketei II
+Spot/Spot5.mag:29:0	b6fdeff65d7c	Restaurant Nangoku
+Spot/Spot5.mag:30:0	829544aa43f0	Restaurant Jasmine
+Spot/Spot5.mag:31:0	63dc9d4cee0e	Restaurant Red Wine Papa
+Spot/Spot5.mag:32:0	6c6cb322aaa1	Yamanote Hamburgtei
+Spot/Spot5.mag:33:0	6e3514190ba2	Rurara-tei
+Spot/Spot5.mag:35:0	e819002d9301	Yoshoku New World
+Spot/Spot5.mag:36:0	6c21c52b8107	Yamada Ramen
+Spot/Spot5.mag:37:0	f9135625dd4d	Shiraishi Yoshoku
+Spot/Spot5.mag:38:0	d08c00cc43d6	Cafe de Yamamoto
+Spot/Spot5.mag:39:0	dacd1588b372	Yoshoku People Akihabara
+Spot/Spot5.mag:41:0	4ac43dc9b751	Restaurant Wawayarin
+Spot/Spot5.mag:42:0	03db350bfef2	Grain Shop
+Spot/Spot5.mag:43:0	1d8aa55daaaa	Lungshan Temple Gate
+Spot/Spot5.mag:44:0	90bcea3c6277	Gourmet 2001
+Spot/Spot5.mag:45:0	a77d883e374e	Tokyo Gourmet Akihabara
+Spot/Spot5.mag:46:0	d3dd579df737	Ideya
+Spot/Spot5.mag:47:0	9d222d99c14c	Shirakawatei
+Spot/Spot5.mag:48:0	a6142e48a38a	Everybody's Place
+Spot/Spot5.mag:49:0	8a5632684958	Shingi's Place
+Spot/Spot5.mag:50:0	f53c82a796cc	Little Seed
+Spot/Spot5.mag:51:0	ee44c9b61810	Himawari
+Spot/Spot5.mag:52:0	09443f40b76c	Ryomiya
+Spot/Spot5.mag:53:0	cb0155a196fa	Radish Field
+Spot/Spot6.mag:6:0	81940c79c9ca	Roppongi Life
+Spot/Spot6.mag:14:0	dc0601c4b1be	Kawamoto House
+Spot/Spot6.mag:15:0	5e0eeb4bcec6	Tenshodo Roppongi
+Spot/Spot6.mag:16:0	4c2d392a56c4	Todorokitei
+Spot/Spot6.mag:17:0	b761e7b74f5a	Yoshokutei Koishi
+Spot/Spot6.mag:18:0	29db8eaac527	Kitchen Concerto
+Spot/Spot6.mag:19:0	17bf1e86b72b	New Japan Lunch Roppongi
+Spot/Spot6.mag:20:0	c6ad87909b2c	Chef Yamashita No.X
+Spot/Spot6.mag:21:0	4d5762403abc	Little Girl's Kitchen
+Spot/Spot6.mag:22:0	34d3e3fcf773	Yoshoku Innocent
+Spot/Spot6.mag:24:0	076431378500	Eyes Wide Open
+Spot/Spot6.mag:25:0	e7e790bb1495	Fairy House
+Spot/Spot6.mag:26:0	d88812b86ed6	Yoshokudo Ichiban
+Spot/Spot6.mag:27:0	fa2ea4d20519	Summer Obasan
+Spot/Spot6.mag:28:0	51b05e37d447	Mr. C's Place
+Spot/Spot6.mag:29:0	c5cd5ae38fab	Kitchen Reiko
+Spot/Spot6.mag:30:0	b5688d15f73b	Yoshoku Family
+Spot/Spot6.mag:31:0	34cead103220	Tutu Roppongi
+Spot/Spot6.mag:32:0	0b25912d42ab	D'Omon
+Spot/Spot6.mag:33:0	61091088de4d	Oita Kitchen
+Spot/Spot6.mag:34:0	fc58c75687de	Restaurant Yagi
+Spot/Spot6.mag:35:0	47042e1cb49f	Yanagiya
+Spot/Spot6.mag:36:0	360955f555ee	Hello Inn
+Spot/Spot6.mag:37:0	d81d452ccbcc	Tokyo Seito Honpo
+Spot/Spot6.mag:38:0	f3f01085c121	Yoshoku Fire Ball
+Spot/Spot6.mag:39:0	d4931036d338	Station Restaurant
+Spot/Spot6.mag:40:0	d7b1a2c41ceb	Seiyo Shokudo Dona
+Spot/Spot6.mag:41:0	2e4d13ee6715	Restaurant Kobayashi
+Spot/Spot6.mag:42:0	22c550ce9d47	Goro Nakamura's Place
+Spot/Spot6.mag:43:0	451658c19a9f	Holly Kawanishi's Place
+Spot/Spot6.mag:44:0	44a765cd84f4	Yoshoku Diamond-ken
+Spot/Spot6.mag:46:0	d4dfad128654	The Emperor
+Spot/Spot6.mag:47:0	1d5ba31b830b	The Boss's Cooking
+Spot/Spot6.mag:48:0	6971cbf8e199	Heisei Yoshoku King
+Spot/Spot6.mag:49:0	9f7ec7f30405	Blue Dog-ken
+Spot/Spot6.mag:50:0	422d5e8d7dd2	Mieken
+Spot/Spot6.mag:51:0	9353c951ea42	Gourmet King
+Spot/Spot6.mag:52:0	24c061bcf6d7	Honest Restaurant
+Spot/Spot6.mag:53:0	bd70b8750a07	Yoshoku Flame
+Spot/Spot7.mag:6:0	c7292ba05b77	Ikebukuro WOW!
+Spot/Spot7.mag:14:0	ef02bf2725d3	Restaurant Mokuyo
+Spot/Spot7.mag:15:0	89f72e9ec9f8	Restaurant Taiyo
+Spot/Spot7.mag:16:0	ba9b63e88e18	Hide's Yoshoku
+Spot/Spot7.mag:17:0	1843f77e7ffb	Fuji Restaurant
+Spot/Spot7.mag:20:0	9aa2eaa0f1aa	Yoshoku Zashiki Matsumi
+Spot/Spot7.mag:21:0	0d3b8d25d08b	Sakamotoken
+Spot/Spot7.mag:22:0	7dde8416e34a	Kitchen Komiyama
+Spot/Spot7.mag:23:0	54f20604c5a1	Irabutei
+Spot/Spot7.mag:24:0	ebfd6e375cbc	Yoshoku Kashiwada
+Spot/Spot7.mag:26:0	59653b52baa4	Taishu Shokudo
+Spot/Spot7.mag:28:0	69e82e575302	Cafe de Bizet
+Spot/Spot7.mag:29:0	b4f964011a94	Yoshoku Market
+Spot/Spot7.mag:30:0	4d9cf70edf97	Hilltop Cafe
+Spot/Spot7.mag:31:0	117526520ec6	Ichioka's Yoshoku
+Spot/Spot7.mag:32:0	91ba8c042630	Yoshoku Free
+Spot/Spot7.mag:33:0	72dfdea42ad0	Little White House
+Spot/Spot7.mag:34:0	27c6525529b6	Shokudo
+Spot/Spot7.mag:36:0	074567aedc8a	Taishu Restaurant
+Spot/Spot7.mag:37:0	8faa3b2f10a3	Yoshoku Big Bonus
+Spot/Spot7.mag:38:0	31efa3a5221b	Buyer Shokudo
+Spot/Spot7.mag:40:0	217c53686ce4	Polar Bear
+Spot/Spot7.mag:41:0	7105c3639411	Restaurant Odakyu
+Spot/Spot7.mag:42:0	0cc239a19bec	Yoshoku Kodo
+Spot/Spot7.mag:43:0	10ab5bf281af	All-Round Yoshoku Hall
+Spot/Spot7.mag:44:0	b42951042cf6	James Funakubo Ikebukuro
+Spot/Spot7.mag:45:0	1896d9a0118c	Restaurant Komatsu
+Spot/Spot7.mag:46:0	43366cb6b7e6	Yoshoku Baby
+Spot/Spot7.mag:47:0	e8e913562697	Yoshoku Under
+Spot/Spot7.mag:48:0	4a32c7bf16af	Urashima Taro Honpo
+Spot/Spot7.mag:50:0	a9fea3349ccf	Yoshoku Kobo
+Spot/Spot7.mag:51:0	c5b1d11ef9c2	Restaurant Block Castle
+Spot/Spot7.mag:52:0	fc14fbd2d064	Yoshoku Honey
+Spot/Spot7.mag:53:0	2be1fbdc1607	Tenpudo Ikebukuro
+Spot/Spot8.mag:6:0	4a10179c2a77	Shinbashi Report
+Spot/Spot8.mag:14:0	e88ceb2196fc	Udagawa Kitchen
+Spot/Spot8.mag:15:0	16701c973870	Hello Shokudo
+Spot/Spot8.mag:16:0	127c1a00b67e	Little Chef
+Spot/Spot8.mag:17:0	26431d398dc2	Yoshokuya
+Spot/Spot8.mag:18:0	ab1210d6add6	Restaurant Den'en
+Spot/Spot8.mag:19:0	d86c156b639a	Fragrant Hut
+Spot/Spot8.mag:20:0	71a75ab5e40f	Western Cuisine
+Spot/Spot8.mag:21:0	00b916f1fb7d	Cafe Victor
+Spot/Spot8.mag:22:0	febd0775c1b6	Yoshoku Kohin
+Spot/Spot8.mag:23:0	cae2ca894601	Muranishi Yoshoku Dojo
+Spot/Spot8.mag:24:0	796f143d0f51	Happy Gourmet
+Spot/Spot8.mag:26:0	ac76fa9b8a2d	Cafe Sunday
+Spot/Spot8.mag:28:0	a3f09b70aa60	Yoshoku Peanuts
+Spot/Spot8.mag:29:0	31de180c3adf	Manraido
+Spot/Spot8.mag:31:0	0ea84d9c5c42	Yoshokubo
+Spot/Spot8.mag:33:0	215672fcbd5b	Tamura Bistro
+Spot/Spot8.mag:34:0	5d538543ddfc	Restaurant Mori
+Spot/Spot8.mag:35:0	267d2d13ec1e	17-ya
+Spot/Spot8.mag:36:0	e4a51224c400	Yoshoku Chain Shinbashi
+Spot/Spot8.mag:37:0	d69263ef2630	Eat-n-Drink-tei
+Spot/Spot8.mag:38:0	71db07438143	Yoshoku Totoro
+Spot/Spot8.mag:39:0	dceea0017723	Mugiya Shokudo
+Spot/Spot8.mag:40:0	a0afe59c2955	Strawberry Shokudo
+Spot/Spot8.mag:41:0	288eeb8e3a6a	Yoshoku Cafe Murasaki
+Spot/Spot8.mag:42:0	0fd5eb7b039c	Shokudo Akaneya
+Spot/Spot8.mag:43:0	e2ef976ea4fc	Yoshokuken
+Spot/Spot8.mag:44:0	f076caeb02c6	World of Stars
+Spot/Spot8.mag:45:0	accb37019af7	Mediterranean
+Spot/Spot8.mag:46:0	28a645f7bd02	Yoshoku Daimon
+Spot/Spot8.mag:47:0	e2f872b7e410	Yoshoku Koken
+Spot/Spot8.mag:48:0	0a0d2c2c34b1	Do Honpo
+Spot/Spot8.mag:49:0	8feb8efbe002	Gourmet Jackson
+Spot/Spot8.mag:50:0	f30ccb11ffcc	Shoseitei
+Spot/Spot8.mag:51:0	2d4b38a2b7f2	Red Guard
+Spot/Spot8.mag:52:0	a20c1b5139c2	Green Tank
+Spot/Spot8.mag:53:0	28c75399af8b	Avieis
+Spot/Spot9.mag:6:0	ca8ddc12a017	Shintoshin Life
+Spot/Spot9.mag:14:0	47a9eff4ce9e	Restaurant Beep-Bo
+Spot/Spot9.mag:15:0	488c6dea7a3d	Yoshoku Senka Yamashiro
+Spot/Spot9.mag:16:0	27ace929fa4b	Yoshoku School
+Spot/Spot9.mag:17:0	8379a0f13acf	Iguana-tei
+Spot/Spot9.mag:18:0	5c8717381c09	Cut Shokudo
+Spot/Spot9.mag:19:0	32795bb188d4	Yoshoku Toyokawa
+Spot/Spot9.mag:21:0	cb91f6e2a4f8	Shirakabaya
+Spot/Spot9.mag:22:0	dacdd55672b6	Restaurant Lemon
+Spot/Spot9.mag:23:0	2eff00801457	Yoshoku Fresh
+Spot/Spot9.mag:24:0	3c90ac4709ec	Gourmand
+Spot/Spot9.mag:25:0	bed16b696eb5	Number 1 Gourmet
+Spot/Spot9.mag:26:0	5aa2085475e1	Yoshoku Wayama
+Spot/Spot9.mag:27:0	1e9a0f3b6554	Restaurant Hirai
+Spot/Spot9.mag:28:0	6d9087dcd041	Restaurant Truth
+Spot/Spot9.mag:29:0	634c92116af5	Restaurant Hamako
+Spot/Spot9.mag:30:0	66bbf887b076	Romania
+Spot/Spot9.mag:31:0	4937d314006e	Bimido
+Spot/Spot9.mag:32:0	98ab07747674	Restaurant Hiroyuki
+Spot/Spot9.mag:33:0	1a26d4d41667	Restaurant Ryu
+Spot/Spot9.mag:35:0	06886ba6675a	Yoshoku Maestro
+Spot/Spot9.mag:38:0	aa4ccc6bbd79	Himawari-do
+Spot/Spot9.mag:39:0	7c3d749d5258	Kirin Shokudo
+Spot/Spot9.mag:40:0	b333f03a4955	Yoshokuya Red
+Spot/Spot9.mag:41:0	39f25cc7b60f	Yoshoku Subway
+Spot/Spot9.mag:42:0	683c727f9bd8	Gourmet Celebrate
+Spot/Spot9.mag:43:0	cce7a0cd8870	Yoshoku Boy
+Spot/Spot9.mag:44:0	229ab882bf37	Bistro Terayamaan
+Spot/Spot9.mag:45:0	eb788968a76a	Drama-tei
+Spot/Spot9.mag:46:0	3d5cc0bde1ce	Sasaki Yoshokutei
+Spot/Spot9.mag:47:0	12968310d0b1	Yoshoku Marine
+Spot/Spot9.mag:49:0	4625e4aec550	Yoshoku Punch-ken
+Spot/Spot9.mag:50:0	76e3b2226870	Cafe Hottest
+Spot/Spot9.mag:51:0	8778c8761609	Satakeya
+Spot/Spot9.mag:53:0	c602636db185	Tulip-ken
+Tabitem/R0tab24.itm:12:0	f70a4151db1a	Standard Brown No.1
+Tabitem/R1itm01.itm:12:0	f7fe722319e2	Mini Palm
+Tabitem/R1itm02.itm:12:0	6130de372193	Tall Tree
+Tabitem/R1tab09.itm:12:0	5e7f400edc1b	PSD No.8-2
+Tabitem/R1tab10.itm:12:0	9f1603b0718e	PSD No.8-4
+Tabitem/R1tab11.itm:12:0	a0076e820903	PSD No.8-6
+Tabitem/R3itm06.itm:12:0	7f62e627e22b	Table Flower
+Tabitem/R3itm07.itm:12:0	3177fb1b070c	Table Flower No.2
+Tabitem/R3itm08.itm:12:0	89748fb673f9	Round Floor Lamp
+Tabitem/R3itm11.itm:12:0	f18445552e10	Coat Rack
+Tabitem/R3tab06.itm:12:0	3c9b8d71d51f	Edomaru No.2
+Tabitem/R3tab07.itm:12:0	ac1c1b2a880a	Edomaru No.4
+Tabitem/R3tab08.itm:12:0	e628cc1b5d06	Edomaru No.6
+Tabitem/R3tab28.itm:12:0	5b1ba9dcf9bc	Oedo No.1
+Tabitem/R4itm04.itm:12:0	c917817ad9a1	Creator's Statue
+Tabitem/R4itm05.itm:12:0	e40a6a43b0da	Creator's Gold Statue
+Waiter/Psd00.psn:10:0	f885ec3ac739	Takuma Kunisaki
+Waiter/Psd01.psn:10:0	376d63f769f8	Kazuya Yamagishi
+Waiter/Psd02.psn:10:0	d45bc6af3295	Akihiro Okashita
+Waiter/Wait01.psn:10:0	5aec79d668e1	Natsumi Kameyama
+Waiter/Wait02.psn:10:0	fe29b019e282	Ayako Kinoshita
+Waiter/Wait03.psn:10:0	610f8201201c	Makoto Kato
+Waiter/Wait04.psn:10:0	149b1c1ff0dc	Rika Kuno
+Waiter/Wait05.psn:10:0	61c086febba9	Takeshi Akiyama
+Waiter/Wait06.psn:10:0	0f931d4aa669	Nijiko Kodaira
+Waiter/Wait07.psn:10:0	2472f8cc2b82	Koji Sekiguchi
+Waiter/Wait08.psn:10:0	4cbf90c53a7b	Yutaka Motonami
+Waiter/Wait09.psn:10:0	ed806d34fff5	Midori Sawada
+Waiter/Wait10.psn:10:0	b6eeae8d75e4	Yoko Aihara
+Waiter/Wait11.psn:10:0	06558278dc62	Satomi Jonouchi
+Waiter/Wait12.psn:10:0	5b2c5f75ab94	Noriyo Yamauchi
+Waiter/Wait13.psn:10:0	cf2c4b48ffcf	Mitsuyo Anzai
+Waiter/Wait14.psn:10:0	a4bfc66ff9a4	Tetsuya Ando
+Waiter/Wait15.psn:10:0	180d323f97d7	Junichi Narusawa
+Waiter/Wait16.psn:10:0	7eb54a601934	Kojiro Fukuda
+Waiter/Wait17.psn:10:0	704cfb6c6e89	Rinko Haruyama
+Waiter/Wait18.psn:10:0	cb0a47177c3d	Keiko Sakuma
+Waiter/Wait19.psn:10:0	cd45bb05b1a7	Mihoko Takeda
+Waiter/Wait20.psn:10:0	1fbbf7479d8c	Saori Kudo
+Waiter/Wait21.psn:10:0	92c325a21c6b	Rie Kamakura
+Waiter/Wait22.psn:10:0	1c8e7b604b69	Toshie Karasawa
+Waiter/Wait23.psn:10:0	6f8bf1fdbd3b	Junichiro Sakuragi
+Waiter/Wait24.psn:10:0	2668fea9530d	Miho Fujii
+Waiter/Wait25.psn:10:0	9e76e0209f83	Fumiko Kitamura
+Waiter/Wait26.psn:10:0	082828b3bf75	Kenta Kurato
+Waiter/Wait27.psn:10:0	4f68a1f102a3	Yoko Akimoto
+Waiter/Wait28.psn:10:0	13f83411fa83	Saki Utsunomiya
+Waiter/Wait29.psn:10:0	2ec3dfaefef0	Masanobu Narayamada
+Waiter/Wait30.psn:10:0	a2417795a948	Hatsumi Inoue
+Waiter/Wait31.psn:10:0	f736b423315d	Emiko Muramori
+Waiter/Wait32.psn:10:0	bb5fcb896acc	Gennoshin Hanaguro
+Waiter/Wait33.psn:10:0	4d81bcf75f97	Naoya Osanai
+Waiter/Wait34.psn:10:0	88bcedac8b33	Eiko Tominaga
+Waiter/Wait35.psn:10:0	85fee375aca6	Katsunori Uchida
+Waiter/Wait36.psn:10:0	ee823726358e	Kiyoto Haruhara
+Waiter/Wait37.psn:10:0	c7bd03d1be13	Keiji Hayama
+Waiter/Wait38.psn:10:0	d1543e1a052c	Ryuichi Segawa
+Waiter/Wait39.psn:10:0	6fb066f99e31	Yuri Tachibana
+Waiter/Wait40.psn:10:0	fae42c15c9f1	Ikumi Endo
+Wall1/R0wa110.itm:9:0	760bd7cc888a	Champs Elysees
+Wall1/R3wa101.itm:9:0	b6e1da09d231	Mediterranean
+Wall1/R3wa112.itm:9:0	c2647be51542	Light Brown
+Wall1/R3wa118.itm:9:0	27cb9064cc49	St. Paul
+Wall2/R0wa212.itm:10:0	f9fc5c6652d4	P-2100
+Wall2/R0wa217.itm:10:0	463008e32773	P-3000
+Wall2/R3wa208.itm:10:0	6c1ebbc4384d	Miller & Board

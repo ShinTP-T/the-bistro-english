@@ -1,0 +1,37 @@
+# Game data and anything derived from it never goes in git
+SOURCES/
+private-extracted/
+work/
+build/
+dist/
+*.img
+*.bin
+*.iso
+*.cue
+*.ccd
+*.sub
+*.mdf
+*.mds
+*.rar
+*.7z
+*.zip
+*.z
+*.exe
+*.dll
+*.wav
+*.avi
+*.dar
+*.jpg
+*.png
+__pycache__/
+*.pyc
+.claude/settings.local.json
+
+# Local-only notes and agent instructions (not published)
+CLAUDE.md
+BISTRO_1_MASTER_HANDOFF.md
+research/manifest_*.csv
+
+# README screenshots (our own captures of the English edition)
+!docs/media/*.png
+research/
