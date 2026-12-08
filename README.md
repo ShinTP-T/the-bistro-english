@@ -102,7 +102,7 @@ The ending movie plays again (converted from Indeo), and bonus messages now stat
 |---|---|
 | **You need** | Windows 10 or 11 &middot; about 60 MB of disk space &middot; your copy of the Taiwanese Gold edition, *夢幻西餐廳 黃金版* (see step 3) |
 | **1. Download** | `TheBistro-English-Setup-1.0.0.exe` from [Releases](../../releases/latest) |
-| **2. Run it** | Windows may say "Windows protected your PC" because the installer isn't signed: click **More info**, then **Run anyway** |
+| **2. Run it** | Windows may say "Windows protected your PC" because the installer isn't signed: click **More info**, then **Run anyway**. (If your PC uses **Smart App Control**, it blocks the installer outright, because Smart App Control can't make exceptions for single programs.) |
 | **3. Choose your copy** | Give Setup the Gold edition's **installer EXE (about 20.5 MB)** or its **game folder** (installed, "hard-disk version", or extracted from a download). A .rar or .zip download must be extracted first, for example with 7-Zip. Setup often finds your copy by itself, checks every file and tells you if something doesn't match. Your copy is never changed |
 | **4. Play** | Start **The Bistro (English)** from the Start menu. **The Bistro Manual** is right next to it |
 
