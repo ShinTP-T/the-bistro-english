@@ -1,4 +1,4 @@
-"""Hand-tuned dialog geometry for Bistro 1 English (Segoe UI 9), checked with tools/b1/dlg_gallery.py.
+"""Hand-tuned dialog geometry for Bistro 1 English (Segoe UI 9), checked by rendering every dialog.
 
 OVERRIDES has the tools/exe/dlgfit.py format: {"D<id>": {item_index | "dialog": {attr: value}}} in dialog units,
 applied after dlgfit's generic widening (dlgfit.space_units still runs afterwards). It repeats the earlier build.py

@@ -15,7 +15,7 @@ for checking Setup's result.
 Safety rules (make/apply):
 - every original is checked against its hash first; the output is a NEW folder; the original is only read;
 - a new file may only be one of our own text documents (NEW_OK), so no game data can enter as a "new" file;
-- `check`: no 32+ byte piece of any literal run occurs in any original file (needs numpy: use B:\\Tools\\re-venv).
+- `check`: no 32+ byte piece of any literal run occurs in any original file (needs numpy).
   Fill patterns (a pattern of 1 to FILL_PERIOD bytes repeated over 8+ bytes, e.g. a flat background in a picture we
   drew) are not counted as a match and they end a piece: they turn up everywhere and carry no game content.
 

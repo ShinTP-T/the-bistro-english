@@ -1,6 +1,6 @@
 """Build the release into dist/ (git-ignored): one command, run with the analysis venv (pefile, numpy).
 
-  B:\\Tools\\re-venv\\Scripts\\python.exe -I tools/b1/release.py --source <your copy of the TW Gold release> [--version 1.0.0]
+  python -I tools/b1/release.py --source <your copy of the TW Gold release> [--version 1.0.0]
 
 --source is anything tools/b1/prepare.py accepts: the extracted download folder, or the Wise installer EXE.
 Steps, each of which stops the release on failure:
@@ -157,7 +157,7 @@ def main() -> int:
         import numpy  # noqa: F401
         import pefile  # noqa: F401
     except ImportError:
-        raise SystemExit("run with the analysis venv: B:\\Tools\\re-venv\\Scripts\\python.exe -I tools/b1/release.py ...")
+        raise SystemExit("needs a Python with numpy and pefile installed: python -I tools/b1/release.py ...")
     cs = (ROOT / "installer" / "setup.cs").read_text(encoding="utf-8")
     want4 = ".".join((a.version.split(".") + ["0"] * 4)[:4])
     vers = re.findall(r'Assembly(?:File)?Version\("([\d.]+)"\)', cs)

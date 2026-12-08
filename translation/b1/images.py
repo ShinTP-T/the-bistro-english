@@ -4,7 +4,7 @@ English only: boxes, text, fonts and colours. The pictures themselves come from 
 at build time. Parsed with ast.literal_eval (never executed): only NAME = literal assignments.
 
 Coordinates are pixels in the frame, x0, y0, x1, y1 (x1/y1 exclusive), top-left origin.
-Ops (see docs/images_b1.md):
+Ops:
   ("fill", box, rgb | "edge")            solid fill; "edge" = most common colour just outside the box
   ("heal", box[, sel])                   re-grow background over the box (or selected pixels), dithered
                                          sel: {"near": rgb or [rgb...], "tol": n} or {"far": rgb, "tol": n},
@@ -294,8 +294,8 @@ IMAGES = [
          (4, 5, 200, 40))]},
     # ---------------------------------------------------------------- town scenery
     # Shop lots (R_BKxx), their foreground overlays (R_TRxx) and the property photos (R_PVxx frame 0).
-    # Legible signs are re-lettered in English; illegible specks of signage texture are left (see
-    # docs/images_b1.md). Slanted signs use "shear" (isometric walls) and "poly" selections.
+    # Legible signs are re-lettered in English; illegible specks of signage texture are left.
+    # Slanted signs use "shear" (isometric walls) and "poly" selections.
     {"file": "Image/R_TR05.DAR", "sha1": "a7937d66dcdd", "group": "scenery", "ops": [
         # electrical-shop billboard: repaint the red/cream dithered face, then five upright columns
         ("checker", (439, 205, 632, 480), {"poly": [[441, 211], [629, 352], [629, 480], [592, 480], [441, 363]]},

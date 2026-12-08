@@ -1,4 +1,4 @@
-"""Money in the English Bistro 1 reads '¥1,234' / '-¥1,234' (owner request 2026-12-07; docs/style_b1.md, Currency).
+"""Money in the English Bistro 1 reads '¥1,234' / '-¥1,234'.
 
 The game is ANSI (MFC 4.2, *A APIs), and English must work under every Windows code page, so '¥' never travels as
 a code-page byte (0xA5 is '¥' only in cp1252; in cp1250 it is 'Ą', in Big5/GBK/UHC a DBCS lead byte):

@@ -1,7 +1,7 @@
 """Build a clean, verified Bistro 1 (TW Gold) game folder from whatever the player has.
 
 Accepted inputs (searched recursively under <input>):
-  * the Wise installer 夢幻西餐廳黃金版（簡中安裝檔）.EXE (a ZIP with a stub; read with zipfile)
+  * the Wise installer EXE of the TW Gold release, about 20.5 MB (a ZIP with a stub; read with zipfile)
   * an installed / hard-drive copy (folder containing Bistro.exe)
 Files are matched by name (case-insensitive) and accepted only if their SHA-256 matches
 manifests/b1_tw_gold.csv. A damaged file in one source is taken from another source.

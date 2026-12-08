@@ -10,7 +10,6 @@ usage: python -I tools/b1/images.py apply   <game folder> <out folder>   write c
        python -I tools/b1/images.py preview <game folder> [out dir] [--only=NAME]
                                                      before/after PNG sheets (default work/b1/img_preview)
        python -I tools/b1/images.py sha1    <game folder>                print the source hash of each recipe
-Docs: docs/images_b1.md.
 """
 import ast
 import hashlib
@@ -567,7 +566,7 @@ def run_ops(cv, spec, ops):
 # ------------------------------------------------------------------ DAR recipes
 def allowed_entries(dar):
     """Palette entries new pixels may use: skip entries flagged in the palette (HYPOTHESIS: animated /
-    reserved, see docs/formats/dar.md) unless nearly all are flagged (LOGO.DAR)."""
+    reserved) unless nearly all are flagged (LOGO.DAR)."""
     free = [i for i in range(256) if not dar.palflags[i]]
     return free if len(free) >= 64 else list(range(256))
 

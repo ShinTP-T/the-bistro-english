@@ -1,7 +1,7 @@
 """PSD .DAR sprite container (The Bistro 1, 1997) -- decoder / encoder / PNG export.
 
-Spec: docs/formats/dar.md.  All 709 TW Gold DARs and all 172 JP-trial DARs parse to exactly EOF and
-re-encode byte-identically (tests/test_dar.py).
+All 709 TW Gold DARs and all 172 JP-trial DARs parse to exactly EOF and
+re-encode byte-identically.
 
 File:   "DAR:" u16 0x0138  u16 frame_count  u16 4  u16 0      (12 bytes)
         palette 256 x (B,G,R,F)                                  (1024 bytes, 0x0C..0x40B)

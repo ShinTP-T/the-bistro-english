@@ -6,7 +6,7 @@
 
 `installer/Indeo3.cs` is kept as a separate source file with its LGPL notice in the header.
 Anyone may replace or modify it and rebuild the installer with the stock .NET Framework 4 `csc.exe`
-(see `tools/video/build.ps1` and `docs/video_b1.md`). All other files under `installer/` and
-`tools/video/` are original project code.
+(`python -I installer/build_setup.py <patch.json> <out.exe>`, or `tools/b1/release.py`). All other
+files under `installer/` are original project code.
 
-FFmpeg itself (`C:\ffmpeg`) is used only as a development oracle; it is not part of the release.
+FFmpeg itself was used only as a reference during development; it is not part of the release.

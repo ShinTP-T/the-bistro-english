@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 # Compiled together. MovieConvert.cs, Indeo3.cs (LGPL-2.1), Video1Enc.cs and AviIO.cs are the movie converter
-# (see docs/video_b1.md, docs/third_party.md); MovieHook.cs adapts it to Setup.
+# (see docs/third_party.md); MovieHook.cs adapts it to Setup.
 SOURCES = ["setup.cs", "SetupUI.cs", "MovieHook.cs", "MovieConvert.cs", "Indeo3.cs", "Video1Enc.cs", "AviIO.cs"]
 _WIN = Path(r"C:\Windows\Microsoft.NET")
 FW = next((d for d in (_WIN / "Framework64" / "v4.0.30319", _WIN / "Framework" / "v4.0.30319") if (d / "csc.exe").exists()),

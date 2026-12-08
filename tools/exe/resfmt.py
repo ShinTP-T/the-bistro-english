@@ -1,7 +1,7 @@
 # Copied from River-ty Town English Edition (same author), tools/resfmt.py.
 """Parse and serialise Win32 MENU, DIALOG/DIALOGEX and STRINGTABLE resources (UTF-16LE templates).
 
-Round trip is byte-identical for every River.exe menu, dialog and string block (tests/test_resfmt.py).
+Round trip is byte-identical for every menu, dialog and string block of the game.
 Pure stdlib.
 """
 import struct

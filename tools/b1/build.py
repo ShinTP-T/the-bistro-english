@@ -7,7 +7,7 @@
   --pseudo : replace EVERY unit with an ASCII tag (coverage test); real translations ignored
 
 Rules: English must be ASCII. A translation whose sha1 no longer matches the source is an error.
-Run with the analysis venv (needs pefile):  B:\\Tools\\re-venv\\Scripts\\python.exe -I build.py base out [--pseudo]
+Run with a Python that has pefile:  python -I tools/b1/build.py <original folder> <output folder> [--pseudo]
 """
 import csv
 import hashlib
@@ -91,7 +91,7 @@ class Text:
             return fallback
         if self.prefix == "s" and re.search(r"%(?![n%])", en.replace("%%", "")):
             # script text goes through FormatMessage (and event messages through sprintf): anything but %n / %%
-            # makes the game throw (docs/overflow_b1.md, VERIFIED)
+            # makes the game throw (VERIFIED)
             self.errors.append(f"{uid}: '%' other than %n or %% in script text: {en!r}")
             return fallback
         self.used += 1
