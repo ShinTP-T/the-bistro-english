@@ -9,7 +9,7 @@
   &nbsp;
   <img alt="Translation 100%" src="https://img.shields.io/badge/translation-100%25-3a3846?style=for-the-badge&labelColor=1b1922">
   &nbsp;
-  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-3a3846?style=for-the-badge&labelColor=1b1922"></a>
+  <a href="LICENSE.md"><img alt="MIT + CC BY" src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY-3a3846?style=for-the-badge&labelColor=1b1922"></a>
 </p>
 
 <p align="center">
@@ -223,8 +223,11 @@ No Chinese or Japanese source text is stored in this repository.
 
 ## Credits
 
-**The Bistro** was developed by PSD (PRIME System Development) and published in Taiwan by Wayi International. All
-rights to the game belong to their respective owners. This translation, its tools and its manual are a non-commercial
-fan work, released under the [MIT License](LICENSE).
+- **The Bistro** (c) 1997 PSD (PRIME System Development); Taiwanese Gold edition (c) 1998 Wayi International. All
+  rights to the game belong to their owners.
+- **English edition:** JWS, with Claude (Anthropic) as translator, reviewer and engineer.
+- Movie converter based on FFmpeg's Indeo 3 decoder (LGPL-2.1-or-later).
+
+This is a non-commercial fan work. Code: MIT; English text and documents: CC BY 4.0. See [LICENSE.md](LICENSE.md).
 
 <p align="center"><sub>Made with care for a small, strange, wonderful 1997 game.</sub></p>
