@@ -326,6 +326,9 @@ namespace BistroSetup
                 if (LooksLikeInstaller(input)) files.Add(input);
                 else if (Path.GetFileName(input).Equals(App.GameExe, StringComparison.OrdinalIgnoreCase))
                     input = Path.GetDirectoryName(input);
+                else if (Array.IndexOf(new[] { ".rar", ".zip", ".7z" }, Path.GetExtension(input).ToLowerInvariant()) >= 0)
+                    throw new SetupError(Path.GetFileName(input) + " is an archive. Extract it first (for example with 7-Zip), " +
+                                         "then choose the extracted folder.");
                 else
                     throw new SetupError(Path.GetFileName(input) + " is not the game's installer or Bistro.exe.\r\n" + Expected());
             }

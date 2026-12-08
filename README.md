@@ -34,8 +34,6 @@ It never came out in English. This project changes that: a complete translation 
 > This is an unofficial fan project, not affiliated with PSD or Wayi International. **You need your own copy of the
 > game.** Nothing from the game is in this repository: Setup builds the English edition from your files.
 
-<br>
-
 ## Highlights
 
 <table>
@@ -43,103 +41,69 @@ It never came out in English. This project changes that: a complete translation 
 <td width="50%" valign="top">
 
 ### Every word in English
-All **2,110 strings**: menus, dialogs, staff profiles, dishes, furniture, events, magazine rankings and
-reports. **53 pictures** with lettering are redrawn, from the title logo and 19 magazine covers to the shop signs
-in town. Prices read the way they should: **¥1,000**.
+All **2,110 strings** and **53 redrawn pictures**, from the title logo to 19 magazine covers. Prices read
+**¥1,000**.
+
+### A cleaner interface
+30+ dialogs re-laid out for English, a modern system font, a redesigned **Status** panel and readable charts.
+
+### Safe, one-click Setup
+Verifies your copy file by file, never touches your originals, needs no admin rights, uninstalls cleanly and
+keeps your saves.
 
 </td>
 <td width="50%" valign="top">
 
 ### Made for modern Windows
-Smooth, even frame pacing at the designed 30 fps. Real **full screen** (Alt+Enter or F11) and a freely resizable,
-maximizable window, both kept at the original 4:3 shape. No Chinese or Japanese language settings are needed.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### A cleaner interface
-More than 30 dialogs re-laid out for English, a modern system font, a redesigned **Status** panel, and charts
-you can read. Drop-down lists, the loan screen and the security equipment are translated too.
-
-</td>
-<td width="50%" valign="top">
+Even 30 fps, real **full screen** (Alt+Enter or F11) and a resizable 4:3 window. No Chinese or Japanese language
+settings needed.
 
 ### A real manual
-A **15,000-word player's manual**, translated from the printed Gold manual and checked against the game's
-code: a first-day checklist, every screen explained, troubleshooting, and full tables of districts, dishes,
-staff and furniture. Setup installs it with a Start-menu shortcut.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Safe, one-click Setup
-Setup verifies your copy file by file, never changes your original files, installs for your user only (no
-administrator rights) and uninstalls cleanly. Your saved games are always kept.
-
-</td>
-<td width="50%" valign="top">
+A **15,000-word player's manual** from the printed Gold manual, checked against the game's code, with full tables
+of districts, dishes and staff.
 
 ### Fixes along the way
-The ending movie is converted from the long-gone Indeo codec so it plays again. Bonus and event messages that
-stated the wrong amount in the original now show what the game actually pays.
+The ending movie plays again (converted from Indeo), and bonus messages now state what the game actually pays.
 
 </td>
 </tr>
 </table>
-
-<br>
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/media/gameplay.png" alt="A small restaurant in Kiba during lunch" width="88%">
+  <img src="docs/media/gameplay.png" alt="A small restaurant in Kiba during lunch" width="100%">
+  <br><sub>A small shop in Kiba, at 2x as the game draws it at 1280x960.</sub>
 </p>
 
 <p align="center">
   <img src="docs/media/status.png" alt="The redesigned Status panel" width="70%">
+  <br><sub>The redesigned <b>Status</b> panel</sub>
 </p>
 
 <table>
 <tr>
-<td width="50%"><img src="docs/media/staff_hire.png" alt="Hiring a waiter"></td>
-<td width="50%"><img src="docs/media/data_today.png" alt="Restaurant Data: today's guests by type"></td>
-</tr>
-<tr>
-<td align="center"><sub><b>Staff</b> &middot; Every applicant has a profile, wage and personality.</sub></td>
-<td align="center"><sub><b>Restaurant Data</b> &middot; Guests per hour by type, top dishes, reservations.</sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="docs/media/settings_exterior.png" alt="Changing the exterior"></td>
-<td width="50%"><img src="docs/media/menu.png" alt="Setting up the menu"></td>
-</tr>
-<tr>
-<td align="center"><sub><b>Renovation</b> &middot; Exteriors, entrances, interiors and floors.</sub></td>
-<td align="center"><sub><b>Dishes/Menu</b> &middot; Build the menu one category at a time.</sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="docs/media/settings_equipment.png" alt="Equipment and security"></td>
-<td width="50%"><img src="docs/media/data_popularity.png" alt="Popularity and rating"></td>
-</tr>
-<tr>
-<td align="center"><sub><b>Equipment</b> &middot; Kitchens, cameras, alarms and guard service.</sub></td>
-<td align="center"><sub><b>Popularity and Rating</b> &middot; Magazine stars and local rankings.</sub></td>
+<td width="50%" valign="top" align="center">
+<img src="docs/media/staff_hire.png" alt="Hiring a waiter" width="100%"><br><sub><b>Staff</b> &middot; Every applicant has a profile, wage and personality.</sub><br><br>
+<img src="docs/media/settings_exterior.png" alt="Changing the exterior" width="100%"><br><sub><b>Renovation</b> &middot; Exteriors, entrances, interiors and floors.</sub><br><br>
+<img src="docs/media/data_today.png" alt="Restaurant Data: today's guests by type" width="100%"><br><sub><b>Restaurant Data</b> &middot; Guests per hour by type, top dishes, reservations.</sub><br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<img src="docs/media/menu.png" alt="Setting up the menu" width="100%"><br><sub><b>Dishes/Menu</b> &middot; Build the menu one category at a time.</sub><br><br>
+<img src="docs/media/settings_equipment.png" alt="Equipment and security" width="100%"><br><sub><b>Equipment</b> &middot; Kitchens, cameras, alarms and guard service.</sub><br><br>
+<img src="docs/media/data_popularity.png" alt="Popularity and rating" width="100%"><br><sub><b>Popularity and Rating</b> &middot; Magazine stars and local rankings.</sub><br><br>
+</td>
 </tr>
 </table>
 
-<br>
-
 ## Installing
 
-| | |
+| Step | What to do |
 |---|---|
-| **You need** | Windows 10 or 11 &middot; about 60 MB of disk space &middot; the Taiwanese Gold edition of *夢幻西餐廳 黃金版*: its installer EXE (about 20.5 MB), an installed or "hard-disk version" folder, or the folder you extracted a download into |
+| **You need** | Windows 10 or 11 &middot; about 60 MB of disk space &middot; your copy of the Taiwanese Gold edition, *夢幻西餐廳 黃金版* (see step 3) |
 | **1. Download** | `TheBistro-English-Setup-1.0.0.exe` from [Releases](../../releases/latest) |
 | **2. Run it** | Windows may say "Windows protected your PC" because the installer isn't signed: click **More info**, then **Run anyway** |
-| **3. Choose your copy** | Point Setup at the installer file or the game folder. It checks every file against the known original and tells you if something doesn't match |
+| **3. Choose your copy** | Give Setup the Gold edition's **installer EXE (about 20.5 MB)** or its **game folder** (installed, "hard-disk version", or extracted from a download). A .rar or .zip download must be extracted first, for example with 7-Zip. Setup often finds your copy by itself, checks every file and tells you if something doesn't match. Your copy is never changed |
 | **4. Play** | Start **The Bistro (English)** from the Start menu. **The Bistro Manual** is right next to it |
 
 Running Setup again over an existing install updates it and keeps your saved games.
@@ -149,29 +113,33 @@ Running Setup again over an existing install updates it and keeps your saved gam
 - **Full screen:** **Options > Full Screen**, or press **Alt+Enter** or **F11**. Press **Esc** (or the same key) to
   return to a window. The game fills the screen at its original 4:3 shape.
 - **Window:** drag the edges to resize it, or maximize it. The game remembers your choice.
-- **Turning items:** while placing an item, **right-click** to turn it 90 degrees.
 - **Saved games** store the game folder's path. Keep the game where Setup put it; to update, run Setup again into
   the same folder.
 - **Restaurant names** are one word: the game does not allow spaces or `" # % ; / \`.
 
 ### Getting your first customers
 
-The game explains very little. If nobody comes, or guests sit down and leave angry, check these:
+The game explains very little. Three things catch almost every new player:
 
-1. **You seat the guests yourself.** When the status line says "1 group(s) waiting for a table", **click the
-   waiting guests (the bubble shows the party size), then click a free table.** Be quick: waiting guests lose
-   patience. A waiter given the seating duty in Floor Layout will also seat guests when she is free.
-2. **Menu:** add dishes in **Settings > Dishes/Menu**. Guests will not order from an empty menu.
-3. **Face items toward the floor:** registers, tables and counters have a front, and staff must be able to walk up
-   to it.
-4. **Leave a path** for the waiters to the kitchen's serving side, the register and every table. The kitchen,
-   restroom and register are fixed (green on the Floor Layout map); move tables and chairs (blue) instead. The
-   status line tells you when a waiter is blocked.
-5. **Assign the waiters** in **Settings > Floor Layout**: click each table, the register and the guests' triangle,
-   and choose a waiter. Unassigned tables are never served.
-6. **Don't press Reserve** unless guests have booked. A reserved table is kept free for a booking; if every table is
-   reserved, walk-in guests won't come in at all. Select the table and press Reserve again to undo it.
-7. **Opening hours and day off** are in **Settings > General Settings**. Guests only come while you are open.
+1. **You seat the guests yourself.** Arriving guests wait inside the door with a number over their heads (the
+   size of the group), and the status line says "1 group(s) waiting for a table." **Click the group, then click a
+   free table.** Be quick: waiting guests get angry and leave. The waiter with the seating duty (the triangle in
+   Floor Layout) also seats guests, but only when free.
+2. **Don't press Reserve** in **Settings > Floor Layout** unless guests have booked. A reserved table (marked R) is
+   kept empty, and if every table is reserved, nobody comes in. To undo it, click the table and press
+   **Unreserve**.
+3. **Leave the waiters a path.** When you place items (**Settings > General Settings > Place Items**), keep a
+   walkway at least one square wide to the kitchen's serving side, the register, the restroom and every table.
+   While dragging an item, **right-click** to turn it so its working side faces open floor. If a waiter is
+   blocked, the status line says so ("A waiter can't reach the kitchen").
+
+Before you open, also check:
+
+- **Menu:** **Settings > Dishes/Menu** has some dishes and drinks. Guests won't order from an empty menu.
+- **Waiters:** in **Settings > Floor Layout**, click each table, the register and the triangle; the **Waiter** list
+  should show a waiter, not "(No one assigned)". The dialog won't close until every table and the register have
+  one.
+- **Opening hours and day off:** **Settings > General Settings**. Guests only come while you are open.
 
 The full manual covers everything else, from staff skills to the Greatest Restaurant of the Year. It is installed
 with the game (**The Bistro Manual** in the Start menu) and is also [in this repository](manual/b1_manual.md).
@@ -192,12 +160,11 @@ with the game (**The Bistro Manual** in the Start menu) and is also [in this rep
 <summary><b>Uninstalling</b></summary>
 <br>
 
-**Settings > Apps > Installed apps > The Bistro - English Edition > Uninstall** removes the files Setup installed, the
-shortcuts and the game's settings. Saved games and any other files you created are kept.
+In **Windows Settings > Apps > Installed apps**, find **The Bistro - English Edition** and choose **Uninstall**. This
+removes the files Setup installed, the shortcuts and the game's settings. Saved games and any other files you
+created are kept.
 
 </details>
-
-<br>
 
 ## How it works
 
@@ -253,8 +220,6 @@ python -I tools/b1/release.py --source <your extracted copy or installer EXE>
 No Chinese or Japanese source text is stored in this repository.
 
 </details>
-
-<br>
 
 ## Credits
 

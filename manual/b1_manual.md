@@ -14,29 +14,41 @@ Developed by PSD (Prime System Development). Published in Taiwan by Wayi Interna
 
 ## Quick start: your first day
 
-The game explains very little. Do these things in order and guests will come.
+The game explains very little. Do these things in order and guests will come. The two things almost every new
+player misses are in **bold**: guests are only served if **you seat them**, and **Reserve** turns guests away.
 
-1. **Start a restaurant.** Choose **File > New Restaurant**, type a one-word name and pick **Kiba**, the only
-   district open at the start.
-2. **Build it.** Choose an exterior, an entrance, interior walls and a floor (press **Build** for each). Place the
-   **kitchen**, the **register** and the **restroom**, then some tables. While you drag an item, **right-click to
-   turn it 90 degrees**: kitchens, registers, restrooms and tables have a front, and the staff must be able to walk
-   up to it.
-3. **Hire staff.** At least one waiter and one cook. Two or three waiters and one cook are a good start in Kiba.
-4. **Set up the menu.** In **Dishes/Menu**, add a few dishes and some drinks. Guests do not order from an empty
-   menu. Set the **Order qty** for each dish: food you don't sell is thrown away at the end of the day.
-5. **Floor Layout.** Open **Settings > Floor Layout**. Drag each waiter's dot to where he should stand. Click each
-   table, the register and the blue **triangle** (the entrance, where guests wait to be seated) and choose a waiter
-   for it. The dialog will not close until every table and the register have a waiter.
-6. **Do not press Reserve** unless guests have booked that table. A reserved table is kept free for the booking,
-   and if every table is reserved, no walk-in guests will come in at all.
-7. **Keep paths clear.** Leave a free path from the waiters to the kitchen's serving side, the register, the
-   restroom, the entrance and every table. The status line tells you when a waiter can't get through.
-8. **Opening hours.** Check **Settings > General Settings**: guests only come while you are open.
-9. **Seat the guests.** The waiter with the triangle duty seats arriving guests when he is free. When the status
-   line says "1 group(s) waiting for a table" and nobody moves, **click the waiting group (the bubble shows the
-   party size), then click a free table.** Be quick: waiting guests lose patience.
+1. **Start a restaurant.** Choose **File > New Restaurant** and type a one-word name. On the map, click **Kiba**
+   (the only district open at the start), then press **Move Here** and **OK**. The game now opens each setup page
+   in turn.
+2. **Build the shop.** In **Change Exterior** and **Change Interior**, choose an exterior, an entrance, walls and a
+   floor, and press **Build** for each one.
+3. **Place the items** (**Place Items**). First the **kitchen**, the **register** and the **restroom**: you can't
+   open without them. Then a few tables, smallest first (chapter 5 explains why). **To turn an item, right-click
+   while you drag it** (left button held down): turn the kitchen, register and restroom so that their **red line**
+   (the side the staff use) faces open floor. **Leave a walkway** at least one square wide to the kitchen's red
+   side, the register, the restroom, the blue triangle inside the entrance and one side of every table. If a
+   waiter is boxed in, the status line says "A waiter can't reach the kitchen" (or the register, a guest's
+   seat...).
+4. **Hire staff** (**Hire Waiter**, **Hire Cook**): at least one waiter and one cook. Two or three waiters and one
+   cook are a good start in Kiba.
+5. **Set up the menu.** In **Set Up Menu**, pick a few dishes and some drinks and press **Add to Menu** for each.
+   In **Dish Settings**, set the **Order qty** of each dish: food you don't sell is thrown away at the end of the
+   day.
+6. **Opening hours.** In **General Settings**, check the **Business Hours** and the **Day Off**, then press **OK**.
+   Guests only come while you are open.
+7. **Check the Floor Layout** (**Settings > Floor Layout**, explained in chapter 10). Click each table, the
+   register and the blue triangle, and make sure the **Waiter** list shows a waiter for each, not "(No one
+   assigned)". **Do not press Reserve:** a reserved table (marked R) is kept empty for a booking, and if every
+   table is reserved, nobody comes in. Press **OK**.
+8. **Seat your guests yourself.** Arriving guests wait inside the door with a **number** over their heads (the
+   size of the group), and the status line says "1 group(s) waiting for a table." **Click the group, then click a
+   free table.** Be quick: waiting guests get angry and leave. The waiter who has the triangle also seats guests,
+   but only when he has nothing else to do.
+9. **Help out when it gets busy.** A **dish** over a table means the guests want to order, a **$** means they want
+   to pay: click the bubble, then click a free waiter.
 10. **Save** with **File > Save** (Ctrl+S) at the end of each day.
+
+If something goes wrong, see chapter 19, Troubleshooting.
 
 ---
 
@@ -60,7 +72,9 @@ The highest honour is the **Greatest Restaurant of the Year** award, given each 
 ## 2. Installing and starting
 
 The original installation steps (CD-ROM, Windows 95) do not apply to this edition. Install the English edition with
-its **Setup** program, as described in the "Installing" section of the project's README. Setup creates the
+its **Setup** program, as described in the "Installing" section of the project's README. Setup needs your copy of
+the **Taiwanese Gold edition**: its installer EXE (about 20.5 MB) or the game folder. If your download is an archive
+(.rar or .zip), extract it first (for example with 7-Zip) and choose the extracted folder. Setup creates the
 Start-menu entries **The Bistro (English)** and **The Bistro Manual**. Notes on playing are in `README.txt` in the
 game folder.
 
@@ -400,9 +414,13 @@ of waiting, much less if they are impatient or the restaurant is uncomfortable.
 
 ### Seating guests
 
-A waiter who has the **seating duty** (the triangle in Floor Layout) seats the group at the entrance by himself
-when he is free and a table that fits them is free *(game code)*. When he is busy, or nobody has the seating duty,
-**you** must seat them: **click the number bubble** (the cursor changes to a seat), **then click a table**.
+**Seating guests is your job.** A group that comes in waits inside the entrance (at the blue triangle) with a
+number over their heads, the size of the group, and the status line says "1 group(s) waiting for a table." **Click
+the number bubble** (the cursor changes to a seat), **then click a free table** big enough for the group.
+
+A waiter who has the **seating duty** (the triangle in Floor Layout) also seats waiting groups by himself, but only
+when he is free and a table that fits them is free *(game code)*. In a rush he is rarely free, so keep an eye on the
+door.
 
 ### Taking orders and paying
 
@@ -510,26 +528,58 @@ Some things to know *(game data)*:
 
 ## 10. Floor layout, seating and reservations
 
-**Settings > Floor Layout** shows the floor plan. Fixed items are green, movable items blue. Each waiter is a
-**dot**; the **triangle** is the entrance point where guests wait to be seated.
+**Settings > Floor Layout** is where you tell each waiter **what to look after**. It does not move furniture: to
+move, add or turn tables, use **General Settings > Place Items**.
 
-- **Standby position:** drag a waiter's dot to where that waiter should wait when there is nothing to do (only
-  while closed). Waiters always return there, so the right spot saves a lot of walking.
-- **Duties:** click a table, the register or the triangle. The **Type** and **Item** lines show what you selected.
-  Choose a waiter in the **Waiter** list. **Every table and the register must have a waiter**; the dialog will not
-  close until they do. The triangle (seating) may be left with "(No one assigned)", but then you must seat every
-  guest yourself.
-- **Waiters only serve their own area.** Unless you give them an order yourself, a waiter never serves another
+### What you see
+
+| On the screen | What it is |
+|---|---|
+| The map | Your floor plan seen from above. The kitchen, register and restroom are green; tables and decorations are blue. Each table set is one table on the map. |
+| A **dot** | A waiter. The dot marks where that waiter stands when there is nothing to do. |
+| The blue **triangle** | The spot inside the entrance where arriving guests wait to be seated. |
+| An **R** on a table | The table is reserved (see Reserve below). |
+| **Type:** and **Item:** | What you last clicked. |
+| **Waiter:** list | Who looks after what you clicked. "(No one assigned)" means nobody. |
+| **Reserve** / **Unreserve** | Keeps the selected table empty for guests who booked it, or frees it again. Tables only. |
+
+### Setting it up (do this before your first day)
+
+1. **Click a table.** In the **Waiter** list, choose the waiter who serves it: he takes the orders there and serves
+   the food. Do this for **every table**.
+2. **Click the register** and choose a waiter for it: he takes the money.
+3. **Click the blue triangle** and choose a waiter: he now also **seats arriving guests** when he is free (the
+   *seating duty*). You may leave it at "(No one assigned)", but then you must seat every group yourself.
+4. **Leave Reserve alone.** If a table shows **R**, click it and press **Unreserve**.
+5. *(Optional)* **Drag each dot** to where that waiter should wait, for example next to his tables. Waiters always
+   walk back to their spot, so a good spot saves time. Dots can only be moved while the restaurant is closed.
+6. Press **OK**. If the game says "Every table and the register must have a waiter assigned.", some table or the
+   register still shows "(No one assigned)": click it and choose a waiter.
+
+With one waiter, the game gives him every table, the register and the triangle *(game code)*. With two or more,
+share the tables between them and give the triangle to the one with the least to do.
+
+- **Waiters only serve their own tables.** Unless you give them an order yourself, a waiter never serves another
   waiter's tables (printed manual).
-- With one waiter, the game gives him every table, the register and the seating *(game code)*.
-- **Reserve / Unreserve:** see Reservations in chapter 7.
-
-When a waiter can't get somewhere, the status line says so: "A waiter can't reach a guest's seat", "...the waiting
-area", "...the restroom", "...the register", "...the kitchen". Move tables and decorations to open a path.
+- **Seating is never fully automatic.** Even with the seating duty, the waiter only seats guests when he is free.
+  When you see a group waiting at the door, click it, then click a free table.
 
 The Floor Layout dialog's own hint sums it up:
 "Decide where each waiter (dot) stands. If you have 2+ waiters, assign each one tables, the register and seating.
 (Click on a triangle.)"
+
+### Paths
+
+Waiters walk around tables and decorations; they can't squeeze between them. When a waiter can't get somewhere,
+the status line says so: "A waiter can't reach a guest's seat", "...the waiting area" (the triangle),
+"...the restroom", "...the register", "...the kitchen". Open **General Settings > Place Items** and move tables or
+decorations to open a path at least one square wide. While dragging an item, right-click to turn it.
+
+### Reservations
+
+See Reservations in chapter 7. In short: press **Reserve** only for a table that guests have booked, and press
+**Unreserve** once the booking is over. **Reserved tables are never offered to walk-in
+guests** *(game code)*: if every table is reserved, nobody comes in.
 
 ---
 
@@ -877,10 +927,10 @@ changed files when you update. Make a backup first.
 
 ### Nobody comes in
 
+- **Are your tables reserved?** This is the most common cause. Reserved tables are never offered to walk-ins. Open
+  **Settings > Floor Layout**, click each table marked **R** and press **Unreserve**.
 - **Are you open?** Check the business hours and the day off (**General Settings**). Is today a cleaning-company
   day?
-- **Are all your tables reserved?** Reserved tables are never offered to walk-ins. In **Floor Layout**, select each
-  table marked R and press **Unreserve**.
 - **Is there a free table big enough?** A group only comes in if a free table fits them all. Add some 4- and 6-seat
   tables if groups pass by.
 - **Is the queue full?** At 10 waiting groups nobody else comes in. Seat the waiting groups.
@@ -888,10 +938,11 @@ changed files when you update. Make a backup first.
   with the district's demands (Appendix A), and your prices with its spending power.
 - **Is it night?** Check the street traffic: some districts are empty at certain hours.
 
-### Guests sit and leave angry
+### Guests leave angry
 
-- **Waiting at the door:** seat them yourself (click the number bubble, then a table), or give a free waiter the
-  seating duty (the triangle in Floor Layout).
+- **Waiting at the door** (a number over their heads, "group(s) waiting for a table" in the status line): nobody
+  seated them. **Click the group, then click a free table.** Waiters only seat guests when they are free and have
+  the seating duty (the triangle in Floor Layout).
 - **Waiting to order or pay:** you have too few waiters, or their areas are badly shared. Click the bubble, then a
   free waiter.
 - **Waiting for food:** "The kitchen is swamped." Hire another cook, share the dishes between cooks (**Cooked by**),
@@ -901,15 +952,15 @@ changed files when you update. Make a backup first.
 
 ### "A waiter can't reach the ..."
 
-Tables or decorations block the way. Open **Settings > General Settings > Place Items** (or move tables in the
-shop) and leave a path at least one square wide from every waiter's standby point to the kitchen's serving side,
-the register, the restroom, the entrance triangle and one side of every table. Check that the kitchen, register
-and restroom face open floor (right-click while dragging turns them).
+Tables or decorations block the way. Open **Settings > General Settings > Place Items** and leave a path at least
+one square wide from every waiter's dot (Floor Layout) to the kitchen's serving side, the register, the restroom,
+the entrance triangle and one side of every table. It is usually easiest to move tables and decorations. Check
+that the kitchen, register and restroom face open floor: **right-click while dragging an item to turn it**.
 
 ### Floor Layout won't close
 
-"Every table and the register must have a waiter assigned." Click each table and the register and choose a waiter
-in the **Waiter** list.
+"Every table and the register must have a waiter assigned." Click each table and the register in turn; wherever the
+**Waiter** list shows "(No one assigned)", choose a waiter. See chapter 10.
 
 ### Staff quit
 

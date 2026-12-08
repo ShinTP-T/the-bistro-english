@@ -248,8 +248,8 @@ namespace BistroSetup
                     {
                         if (srcBox.Text.Length > 0) return;
                         if (found != null) srcBox.Text = found;
-                        else SetStatus(srcStatus, "Choose the folder you extracted the download into, the installer EXE, " +
-                                                  "or your installed game folder.", SystemColors.ControlText);
+                        else SetStatus(srcStatus, "Setup didn't find your copy. Click Folder... for the game folder (or the folder you " +
+                                                  "extracted the download into), or File... for the installer EXE (about 20.5 MB).", SystemColors.ControlText);
                     });
                 }) { IsBackground = true };
                 t.Start();
@@ -294,8 +294,8 @@ namespace BistroSetup
         {
             Panel p = Page();
             Text_(p, "This installs The Bistro, PSD's 1997 restaurant game, with all of its text in English.\r\n\r\n" +
-                     "Setup builds the English edition from your own copy of the Taiwanese Gold release (the installer EXE " +
-                     "or the installed game folder). Your copy is only read, never changed.", 0, 84, null);
+                     "Setup builds the English edition from your own copy of the Taiwanese Gold release: its installer EXE " +
+                     "(about 20.5 MB) or the game folder. Extract .rar or .zip downloads first. Your copy is only read, never changed.", 0, 84, null);
             Text_(p, "Your copy of the game", 92, 20, bold);
             srcBox = new TextBox { Location = new Point(0, D(116)), Width = p.Width - D(2 * 92 + 16) };
             Button bf = new Button { Text = "Folder...", Location = new Point(p.Width - D(2 * 92 + 8), D(114)), Size = new Size(D(92), D(26)), FlatStyle = FlatStyle.System };
@@ -329,7 +329,7 @@ namespace BistroSetup
             Button b = new Button { Text = "Browse...", Location = new Point(p.Width - D(92), D(24)), Size = new Size(D(92), D(26)), FlatStyle = FlatStyle.System };
             p.Controls.AddRange(new Control[] { tgtBox, b });
             Text_(p, "Setup creates a new folder for the game (about 56 MB); your own copy is not touched. " +
-                     "A Start menu shortcut is created, and the game appears in Settings > Apps for uninstalling.", 60, 48, null);
+                     "A Start menu shortcut is created, and the game appears in Windows Settings > Apps for uninstalling.", 60, 48, null);
             desktop = new CheckBox { Text = "Create a desktop shortcut", Checked = true, Location = new Point(0, D(114)), AutoSize = true, FlatStyle = FlatStyle.Standard };
             p.Controls.Add(desktop);
             tgtStatus = Text_(p, "", 150, 90, null);
@@ -512,8 +512,9 @@ namespace BistroSetup
                     sb.Append("Installed in ").Append(target).Append(".\r\n\r\n");
                     sb.Append("Start it any time from the Start menu: The Bistro (English).\r\n");
                     sb.Append("Full screen: Options > Full Screen, Alt+Enter or F11 (Esc returns to the window).\r\n");
+                    sb.Append("New to the game? Guests wait at the door until you seat them: click the group, then a free table.\r\n");
                     sb.Append("Saved games remember this folder, so keep the game here.\r\n");
-                    sb.Append("To remove it, use Settings > Apps > Installed apps.");
+                    sb.Append("To remove it, use Windows Settings > Apps > Installed apps.");
                     if (warn != null) foreach (string w in warn) sb.Append("\r\n\r\nNote: ").Append(w);
                     finText.Text = sb.ToString();
                     readMe.Visible = File.Exists(Path.Combine(target, App.ReadMe));
