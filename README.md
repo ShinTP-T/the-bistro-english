@@ -231,6 +231,7 @@ No Chinese or Japanese source text is stored in this repository.
 
 This is a non-commercial fan work. Code: MIT; English text and documents: CC BY 4.0. See [LICENSE.md](LICENSE.md).
 Also available: [The Bistro: Challenge Taiwan - English Edition](https://github.com/ShinTP-T/challenge-taiwan-english),
+[The Bistro: Masters of Food & Wine (PlayStation) - English Edition](https://github.com/ShinTP-T/the-bistro-ps1-english),
 [The Bistro 2 - English Edition](https://github.com/ShinTP-T/the-bistro-2-english) and
 [Only You: Hostess Club King - English Edition](https://github.com/ShinTP-T/only-you-english).
 
