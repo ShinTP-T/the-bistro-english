@@ -1,0 +1,30 @@
+# Game data and anything built from it never goes in git
+SOURCES/
+private-extracted/
+work/
+build/
+dist/
+*.img
+*.bin
+*.iso
+*.cue
+*.ccd
+*.sub
+*.mdf
+*.mds
+*.rar
+*.7z
+*.zip
+*.z
+*.exe
+*.dll
+*.wav
+*.avi
+*.dar
+*.jpg
+*.png
+__pycache__/
+*.pyc
+
+# README screenshots (captures of the English edition)
+!docs/media/*.png

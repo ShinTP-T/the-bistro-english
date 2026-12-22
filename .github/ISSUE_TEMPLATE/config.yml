@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Player's manual
+    url: https://github.com/ShinTP-T/the-bistro-english/blob/main/manual/b1_manual.md
+    about: Quick start, every screen explained, and troubleshooting.
